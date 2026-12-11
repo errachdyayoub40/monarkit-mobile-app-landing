@@ -1,0 +1,165 @@
+---PAGE 1---\nMONARK IT Maroc: Synthèse SEA 
+ 
+Situation actuelle 
+La campagne Google Ads Maroc paie ses clics de plus en plus cher et ne produit pas encore de lead 
+qualifié. Seul le service applications mobiles convertit. 
+ 
+Indicateur 
+Septembre 
+Octobre 
+7 derniers jours 
+Clics 
+250 
+132 
+24 
+CPC moyen 
+8,93 MAD 
+21,64 MAD 
+23,80 MAD 
+Coût 
+2 233 MAD 
+2 856 MAD 
+571 MAD 
+Conversions 
+4,57 
+3 (0 qualifiée) 
+non affiché 
+Coût par conversion 
+489 MAD 
+952 MAD 
+non affiché 
+ 
+Sources : les colonnes Septembre et Octobre viennent du rapport Google Ads d'octobre 2026 de Rhillane. 
+La colonne « 7 derniers jours » vient d'une capture d'écran du compte Google Ads (campagne « Search - 
+Maroc - Dév App | 27 Aug 2026 », vue « 7 derniers jours ») prise fin novembre 2026 depuis google. 
+ 
+•​
+Le mobile porte tout : 61 clics et 3 demandes de contact selon Rhillane, soit toutes les 
+conversions. Les thèmes web, IA et logiciel n'ont produit aucune demande. 
+•​
+Le clic coûte presque deux fois le prix du marché : 23,80 MAD, contre 12,57 MAD estimés par 
+Ubersuggest pour « création application mobile maroc ». 
+•​
+Le budget de 100 MAD par jour ne donne que 3 à 5 clics par jour. 
+ 
+Diagnostic : les annonces intéressent (CTR de 9 à 15 %). Mais la page d'arrivée présente tous les services 
+à la fois et ne contient pas les mots-clés achetés. Google la juge peu pertinente et fait payer le clic plus 
+cher, et le visiteur ne trouve pas tout de suite ce qu'il cherche. 
+ 
+ 
+ 
+ 
+\n---PAGE 2---\nCe que Rhillane a fait 
+Rhillane a travaillé sur les annonces et les mots-clés. Le CTR a progressé, mais le coût du clic a doublé et 
+aucun lead qualifié n'a suivi. 
+Action (octobre 2026) 
+Résultat 
+Nouveaux mots-clés en expression exacte (dont 
+« cutom ai development », avec une faute (manque 
+de “s” sur cutom), et « création application mobile 
+maroc ») 
+Plus de recherches captées, mais des mots-clés 
+absents de la page, et un CPC en hausse 
+Nouveaux thèmes : agence IA, solutions IA, logiciel 
+sur mesure 
+Aucune demande de contact sur ces thèmes 
+Optimisation des annonces et des extensions 
+CTR passé de 6,25 % à 14,60 % 
+Test A/B avec une nouvelle landing page (98/100 sur 
+mobile, contre 62/100) 
+Pas de résultat mesuré 
+Rapport mensuel et e-mail de recommandations 
+Analyse juste, décision demandée à MONARK 
+ 
+Recommandations de Rhillane 
+Un ajustement qu’on ajoute: lancer les landing pages une par une, en commençant par le mobile. 
+Recommandation 
+Notre avis 
+Prioriser le mobile dans le budget 
+C'est le seul service qui convertit. Environ 70 à 80 
+MAD sur les 100 MAD par jour. 
+3 landing pages : mobile, IA, développement 
+web et logiciel 
+D'accord sur le principe, mais une par une. Avec 3 à 
+5 clics par jour, 3 pages en même temps dispersent 
+un trafic trop faible pour savoir ce qui marche. 
+Ordre : mobile d'abord, puis web et logiciel, puis IA. 
+Groupes d'annonces séparés par service, 
+chacun avec ses mots-clés, ses annonces et sa 
+page 
+C'est ce qui fera remonter la note de qualité et 
+baisser le CPC. 
+Tester « Maximiser les clics » avec un CPC 
+maximum de 15 MAD 
+Bon test, proche du prix du marché (12,57 MAD). 
+Mais cette stratégie vise le volume, pas la qualité. Il 
+faudra passer à « Maximiser les conversions » dès 
+que le suivi des leads est fiable. 
+Formulaire à 5 champs : nom, téléphone, e-
+mail, type de projet, description 
+D'accord. Accepter WhatsApp comme téléphone, et 
+ajouter le budget en champ facultatif. 
+\n---PAGE 3---\nCe que MONARK peut faire sur le site 
+Le site est la part du travail qui revient à MONARK, et c'est elle qui fera baisser le CPC et monter les 
+conversions. 
+La landing page mobile (prioritaire) doit contenir : 
+•​
+Un H1 avec le mot-clé : « Création d'application mobile au Maroc (Android et iOS) ». 
+•​
+Les services mobiles, les études de cas (Domy en premier), les garanties et les avis Google 
+(4,9/5). 
+•​
+Un formulaire court en haut de page, et un bouton « Demander un devis gratuit » répété et fixe 
+sur mobile. 
+•​
+Une adresse URL simple, par exemple /application-mobile-maroc. 
+•​
+Une vitesse mobile de 90/100 ou plus, en reprenant la base rapide de la variante (98/100). 
+ 
+Les corrections à faire sur la page actuelle : 
+•​
+H1 : remplacer « Agence dev sur mesure Maroc », répété dans le H1 et l'attribut alt de l'image, 
+par un titre clair. 
+•​
+Formulaire : passer de 13 champs à 5. 
+ 
+Le suivi des conversions, à faire avec Rhillane : 
+•​
+Compter aussi les clics sur WhatsApp et sur le numéro de téléphone. Au Maroc, une partie des 
+contacts passe par là, et ils ne sont pas comptabilisés aujourd'hui. 
+•​
+Indiquer chaque mois à Rhillane quels contacts étaient qualifiés, pour les importer dans Google 
+Ads. 
+Recommandations en plus et les priorités 
+En complément de Rhillane, quelques leviers simples peuvent augmenter le nombre de clics et de leads 
+sans augmenter le budget. 
+Côté SEA (à demander à Rhillane) : 
+•​
+Mots-clés négatifs : gratuit, formation, cours, emploi, stage, télécharger. Et lire chaque semaine 
+le rapport des termes de recherche (les mots-clés négatifs évitent de payer des clics inutiles. Avec 
+un budget de 100 MAD par jour, c'est l'un des réglages les plus rentables.) 
+•​
+Extensions d'annonce : un bouton d'appel, la fiche Google Business (4,9/5 et plus de 100 avis) et 
+des liens vers les réalisations. Elles rendent l'annonce plus grande et plus rassurante. 
+•​
+Horaires et villes : diffuser surtout aux heures de bureau, et cibler d'abord Casablanca et Rabat 
+si les demandes viennent de là. 
+ 
+ 
+ 
+ 
+\n---PAGE 4---\nCôté SEO (MONARK) : 
+•​
+Optimiser la landing page mobile aussi pour Google naturel : « création application mobile 
+maroc » a une difficulté SEO faible (18). La page peut se positionner gratuitement et compléter 
+les annonces. 
+•​
+Ajouter une FAQ sur la page (prix, délai, technologies), pour capter les questions des visiteurs. 
+ 
+Ordre de priorité : 
+1.​ Ajouter les mots-clés négatifs, corriger le H1. 
+2.​ Créer la landing page mobile avec le formulaire à 5 champs et WhatsApp, et mettre en place le 
+suivi des conversions. 
+3.​ Créer le groupe d'annonces mobile et lancer le test « Maximiser les clics » à 15 MAD. 
+4.​ Si le mobile convertit mieux, lancer la page web et logiciel, puis la page IA. 
+ 

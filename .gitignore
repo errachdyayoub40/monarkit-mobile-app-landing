@@ -1,0 +1,8 @@
+# fichiers de travail temporaires
+mobile-app-landing-elementor/mockup-src/raw-*.png
+mobile-app-landing-elementor/mockup-src/flat-*.png
+mobile-app-landing-elementor/mockup-src/mock-*.png
+mobile-app-landing-elementor/mockup-src/{preview,mask,isl,bl}.png
+*.log
+.DS_Store
+Thumbs.db

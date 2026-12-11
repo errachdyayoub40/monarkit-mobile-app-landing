@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Développement d'application mobile iOS &amp; Android au Maroc | MONARK IT</title>
+<meta name="description" content="Agence de développement d'applications mobiles iOS et Android à Marrakech. Cadrage avant code, démo toutes les 2 semaines, code source transféré. Demandez un devis gratuit.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.7l1.5 4.3-2 1.4a12 12 0 006 6l1.4-2 4.3 1.5v2.7a2.1 2.1 0 01-2.3 2.1A16.5 16.5 0 014.5 5.8a2.1 2.1 0 012.1-2.3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 00-7.3 12.8L3.5 20.5l4.3-1.2A8.5 8.5 0 1012 3.5z"/><path d="M8.8 9c0 3.400 2.8 6.2 6.200 6.2"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 5h3"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M5 17v-5a7 7 0 0114 0v5zM8 3.5L9.8 6.2M16 3.5l-1.800 2.7M9.5 11.5h.01M14.5 11.5h.01M8 17v3.5M16 17v3.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.5L16 4.500a2.1 2.100 0 013 3L8 18.500zM14 6.5l3.5 3.5"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="6.5" rx="2"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="2"/><path d="M7.5 7.2h.01M7.5 16.700h.01"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M12 15.500V4M7.500 8.500L12 4l4.500 4.500M4.500 14v4a2 2 0 002 2h11a2 2 0 002-2v-4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 00-14.500-4.500L4 8.500M4 4v4.500h4.500M4 13a8 8 0 0014.500 4.500l1.5-2M20 20v-4.500h-4.500"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.500 3v5.500c0 4.500-3.100 8-7.500 9.500-4.400-1.500-7.500-5-7.500-9.500V6zM8.800 12l2.2 2.2 4.200-4.4"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3.5 19V6M3.5 15h17M20.5 19v-6a3 3 0 00-3-3H11v5M7.2 12.2h.01"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9L12 4.5 21.5 9 12 13.5zM6.500 11v5c0 1.5 2.500 3 5.500 3s5.500-1.5 5.500-3v-5M21.500 9v6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a href="#contenu" class="logo"><img src="assets/img/logo-monarkit-couleur.png" alt="MONARK IT" width="170" height="34"></a>
+    <nav aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#methode">Méthode</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="top-cta">
+      <a class="tel" href="tel:+212666778023" data-track="click_phone"><svg class="ico"><use href="#i-phone"/></svg><span>+212 666 778 023</span></a>
+      <a class="btn btn-navy" href="#devis" data-devis>Devis gratuit</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>Agence mobile à Marrakech – Rabat</p>
+      <h1>Développement d'application mobile <span class="grad">iOS &amp; Android</span></h1>
+      <p class="lead">Livrée <strong>dans les temps</strong>, au <strong>prix annoncé</strong>. Et le code source est à vous.</p>
+      <div class="hero-actions">
+        <a class="btn btn-navy btn-xl" href="#devis" data-devis>Demander mon devis gratuit <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="call" href="tel:+212666778023" data-track="click_phone"><svg class="ico"><use href="#i-phone"/></svg><span><small>Ou appelez-nous</small>+212 666 778 023</span></a>
+      </div>
+      <p class="rating"><span class="score"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4,9/5</strong> sur Google</span><span>Réponse sous 2 h ouvrées</span><span>Sans engagement</span></p>
+    </div>
+
+    <div class="showcase" data-tabs data-autoplay>
+      <div class="show-side">
+        <h2>Votre application, dans votre secteur</h2>
+        <div class="pick" role="tablist" aria-label="Exemples par secteur">
+          <button type="button" role="tab" id="pick-hotel" aria-controls="scene-hotel" aria-selected="true"><svg class="ico"><use href="#i-bed"/></svg><span><b>Hôtellerie</b><small>Réservation directe depuis le téléphone</small></span></button>
+          <button type="button" role="tab" id="pick-immo" aria-controls="scene-immo" aria-selected="false" tabindex="-1"><svg class="ico"><use href="#i-home"/></svg><span><b>Immobilier</b><small>Biens, carte et demandes de visite</small></span></button>
+          <button type="button" role="tab" id="pick-ecole" aria-controls="scene-ecole" aria-selected="false" tabindex="-1"><svg class="ico"><use href="#i-cap"/></svg><span><b>Éducation</b><small>Emplois du temps, notes et annonces</small></span></button>
+          <button type="button" role="tab" id="pick-serv" aria-controls="scene-serv" aria-selected="false" tabindex="-1"><svg class="ico"><use href="#i-calendar"/></svg><span><b>Services</b><small>Rendez-vous et rappels automatiques</small></span></button>
+        </div>
+        <a class="real" href="#realisations">
+          <img src="assets/img/projet-domy.webp" alt="" width="480" height="340">
+          <span><small>Déjà livrée par nos équipes</small><b>Domy <svg class="ico"><use href="#i-arrow"/></svg></b></span>
+        </a>
+      </div>
+      <div class="stage">
+        <div class="scene" id="scene-hotel" role="tabpanel" aria-labelledby="pick-hotel">
+          <p class="sr">Exemple d'écran : réservation d'une suite dans une application d'hôtel.</p>
+          <div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-hotel"><div class="status"><b>9:41</b><i></i></div>
+            <div class="cover">
+              <svg viewBox="0 0 270 150" preserveAspectRatio="xMidYMid slice">
+                <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a8"/><stop offset="1" stop-color="#e98a5a"/></linearGradient></defs>
+                <rect width="270" height="150" fill="url(#sky)"/>
+                <path d="M0 150V52h270v98z" fill="#b9543a"/>
+                <path d="M22 130V92a26 26 0 0152 0v38zM109 130V84a26 26 0 0152 0v46zM196 130V92a26 26 0 0152 0v38z" fill="#6f2c27"/>
+                <path d="M30 130V93a18 18 0 0136 0v37zM117 130V85a18 18 0 0136 0v45zM204 130V93a18 18 0 0136 0v37z" fill="#ffcf8f" opacity=".35"/>
+                <path d="M0 52h270v7H0z" fill="#f3c08c"/>
+                <path d="M0 126h270v24H0z" fill="#f1dcc4"/>
+                <path d="M52 131h166l14 19H38z" fill="#2fb4c4"/>
+                <path d="M70 138h46M142 144h58" stroke="#c9f4f4" stroke-width="2" stroke-linecap="round"/>
+                <path d="M243 126c-2-24 2-44 9-58M252 68c-12-12-26-8-31 2M252 68c2-16-9-24-20-24M252 68c13-12 24-7 28 2M252 68c0-14 9-23 21-22" stroke="#2f6b4a" stroke-width="5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="pad">
+              <div class="app-h"><b>Suite Jardin</b><span>Votre riad · Médina, Marrakech</span></div>
+              <div class="duo"><div><small>Arrivée</small><b>12 déc.</b></div><div><small>Départ</small><b>15 déc.</b></div></div>
+              <ul class="pills"><li>Petit-déjeuner</li><li>Piscine</li><li>Transfert</li></ul>
+              <div class="line"><span>3 nuits · 2 adultes</span><b>5 550 DH</b></div>
+              <div class="app-btn">Réserver en direct</div>
+            </div>
+          </div></div>
+          <div class="float f1" aria-hidden="true"><span class="f-ico"><svg class="ico"><use href="#i-check"/></svg></span><span><b>Nouvelle réservation</b><small>Suite Jardin · 3 nuits</small></span></div>
+          <div class="float f2" aria-hidden="true"><span><small>Réservations du jour</small><b class="big">12</b></span><span class="bars"><i style="--h:35%"></i><i style="--h:55%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:92%"></i></span></div>
+        </div>
+        <div class="scene" id="scene-immo" role="tabpanel" aria-labelledby="pick-immo" hidden>
+          <p class="sr">Exemple d'écran : biens immobiliers sur une carte avec demande de visite.</p>
+          <div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-immo"><div class="status"><b>9:41</b><i></i></div>
+            <div class="map">
+              <svg viewBox="0 0 270 230" preserveAspectRatio="xMidYMid slice">
+                <rect width="270" height="230" fill="#e7efe9"/>
+                <path d="M0 40L270 96M0 168l270-44M62 0l40 230M196 0l-30 230" stroke="#fff" stroke-width="12" fill="none"/>
+                <path d="M0 100h270M130 0v230M0 205l150 25M220 0l50 70" stroke="#fff" stroke-width="5" fill="none"/>
+                <path d="M12 118h56v36H12zM178 176h62v40h-62z" fill="#c6e2c9"/>
+              </svg>
+              <span class="pin" style="left:12%;top:24%">1,9 M</span>
+              <span class="pin on" style="left:52%;top:42%">3,45 M</span>
+              <span class="pin" style="left:22%;top:70%">980 K</span>
+              <span class="pin" style="left:68%;top:14%">2,2 M</span>
+            </div>
+            <div class="pad sheet">
+              <div class="app-h"><b>Villa 4 chambres</b><span>Route de l'Ourika, Marrakech</span></div>
+              <div class="trio"><div><b>320</b><small>m²</small></div><div><b>4</b><small>chambres</small></div><div><b>Oui</b><small>piscine</small></div></div>
+              <div class="line"><span>Prix</span><b>3 450 000 DH</b></div>
+              <div class="app-btn">Planifier une visite</div>
+            </div>
+          </div></div>
+          <div class="float f1" aria-hidden="true"><span class="f-ico"><svg class="ico"><use href="#i-calendar"/></svg></span><span><b>Demande de visite</b><small>Samedi à 11:00</small></span></div>
+          <div class="float f2" aria-hidden="true"><span><small>Contacts cette semaine</small><b class="big">28</b></span><span class="bars"><i style="--h:40%"></i><i style="--h:30%"></i><i style="--h:60%"></i><i style="--h:52%"></i><i style="--h:78%"></i><i style="--h:88%"></i></span></div>
+        </div>
+        <div class="scene" id="scene-ecole" role="tabpanel" aria-labelledby="pick-ecole" hidden>
+          <p class="sr">Exemple d'écran : emploi du temps, progression et annonces d'une application d'école.</p>
+          <div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-ecole"><div class="status"><b>9:41</b><i></i></div>
+            <div class="band"><small>Bonjour Yasmine</small><b>Mon école</b>
+              <div class="next"><small>Prochain cours · 10:30</small><b>Mathématiques</b><span>Salle B12</span></div>
+            </div>
+            <div class="pad">
+              <div class="sec">Ma progression</div>
+              <div class="prog"><span>Mathématiques</span><b>82 %</b><i style="--w:82%"></i></div>
+              <div class="prog"><span>Anglais</span><b>68 %</b><i style="--w:68%"></i></div>
+              <div class="prog"><span>Informatique</span><b>91 %</b><i style="--w:91%"></i></div>
+              <div class="sec">Annonces</div>
+              <div class="item"><i></i><span><b>Réunion parents</b><small>Jeudi à 17:00</small></span></div>
+              <div class="item alt"><i></i><span><b>Résultats publiés</b><small>2e trimestre</small></span></div>
+            </div>
+          </div></div>
+          <div class="float f1" aria-hidden="true"><span class="f-ico"><svg class="ico"><use href="#i-chat"/></svg></span><span><b>Notification envoyée</b><small>À tous les parents</small></span></div>
+          <div class="float f2" aria-hidden="true"><span><small>Présence aujourd'hui</small><b class="big">96 %</b></span><span class="bars"><i style="--h:80%"></i><i style="--h:86%"></i><i style="--h:74%"></i><i style="--h:90%"></i><i style="--h:84%"></i><i style="--h:96%"></i></span></div>
+        </div>
+        <div class="scene" id="scene-serv" role="tabpanel" aria-labelledby="pick-serv" hidden>
+          <p class="sr">Exemple d'écran : prise de rendez-vous dans une application de services.</p>
+          <div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-serv"><div class="status"><b>9:41</b><i></i></div>
+            <div class="pad top-pad">
+              <div class="app-h"><b>Prendre rendez-vous</b><span>Choisissez un jour et une heure</span></div>
+              <div class="days"><div><small>Lun</small><b>7</b></div><div><small>Mar</small><b>8</b></div><div class="on"><small>Mer</small><b>9</b></div><div><small>Jeu</small><b>10</b></div><div><small>Ven</small><b>11</b></div></div>
+              <div class="sec">Horaires disponibles</div>
+              <div class="slots"><span>09:00</span><span>09:45</span><span class="off">10:30</span><span>11:15</span><span class="on">14:00</span><span>14:45</span><span class="off">15:30</span><span>16:15</span><span>17:00</span></div>
+              <div class="item"><i></i><span><b>Intervention à domicile</b><small>Durée : 45 min</small></span></div>
+              <div class="line"><span>Total</span><b>150 DH</b></div>
+              <div class="app-btn">Confirmer le rendez-vous</div>
+            </div>
+          </div></div>
+          <div class="float f1" aria-hidden="true"><span class="f-ico"><svg class="ico"><use href="#i-check"/></svg></span><span><b>Rendez-vous confirmé</b><small>Mercredi à 14:00</small></span></div>
+          <div class="float f2" aria-hidden="true"><span><small>Rendez-vous du jour</small><b class="big">17</b></span><span class="bars"><i style="--h:30%"></i><i style="--h:48%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:82%"></i><i style="--h:76%"></i></span></div>
+        </div>
+        <p class="sample">Écrans d'exemple, à titre d'illustration</p>
+      </div>
+    </div>
+
+    <ul class="promises">
+      <li><svg class="ico"><use href="#i-check"/></svg>Prix fixé après cadrage</li>
+      <li><svg class="ico"><use href="#i-check"/></svg>Démo toutes les 2 semaines</li>
+      <li><svg class="ico"><use href="#i-check"/></svg>Code source transféré</li>
+      <li><svg class="ico"><use href="#i-check"/></svg>Publication App Store et Google Play</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof" aria-label="Chiffres et partenaires">
+  <div class="wrap">
+    <dl class="stats">
+      <div><dt>ans d'expérience</dt><dd><span data-count="16">16</span></dd></div>
+      <div><dt>projets digitaux livrés</dt><dd><span data-count="500">500</span>+</dd></div>
+      <div><dt>clients accompagnés</dt><dd><span data-count="300">300</span>+</dd></div>
+      <div><dt>sur Google</dt><dd>4,9<small>/5</small></dd></div>
+    </dl>
+    <div class="partners">
+      <p>Ils nous font confiance</p>
+      <ul>
+        <li><img src="assets/img/partenaire-zoho.svg" alt="Zoho" loading="lazy"></li>
+        <li><img src="assets/img/partenaire-cci.svg" alt="Centre du commerce international" loading="lazy"></li>
+        <li><img src="assets/img/partenaire-cjdi.svg" alt="CJDI" loading="lazy"></li>
+        <li><img src="assets/img/partenaire-reseau-entreprendre.svg" alt="Réseau Entreprendre" loading="lazy"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Nos services mobiles</p>
+      <h2>De l'idée aux stores, <em class="cyan">une seule équipe</em>.</h2>
+      <p>Conception, développement, publication et suivi : vous avez un interlocuteur senior du premier atelier à la mise en production.</p>
+    </header>
+    <div class="cards">
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-apple"/></svg>
+        <h3>Applications iOS</h3>
+        <p>Applications fluides pour iPhone et iPad, conformes aux règles de l'App Store.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-android"/></svg>
+        <h3>Applications Android</h3>
+        <p>Applications stables sur la diversité des écrans et des versions Android.</p>
+      </article>
+      <article class="card card-dark reveal">
+        <svg class="ico ico-box"><use href="#i-layers"/></svg>
+        <h3>iOS + Android en une base</h3>
+        <p>React Native ou Flutter pour lancer sur les deux plateformes avec un budget maîtrisé. Natif quand le projet l'exige.</p>
+        <a class="link" href="#devis" data-devis="Nouvelle application iOS et Android">Chiffrer mon application <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-pen"/></svg>
+        <h3>Design UX/UI</h3>
+        <p>Maquettes et prototype cliquable sur Figma, validés avant le développement.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-server"/></svg>
+        <h3>Back-office et intégrations</h3>
+        <p>Interface d'administration, API et connexion à vos outils : CRM, Zoho, ERP.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-store"/></svg>
+        <h3>Publication sur les stores</h3>
+        <p>Nous gérons la mise en ligne sur l'App Store et Google Play, fiches comprises.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-refresh"/></svg>
+        <h3>Reprise et refonte</h3>
+        <p>Audit d'une application existante : bugs, lenteurs, design daté, puis plan d'action.</p>
+        <a class="link" href="#devis" data-devis="Refonte ou reprise d'une application">Faire auditer mon app <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <svg class="ico ico-box"><use href="#i-shield"/></svg>
+        <h3>Tests et maintenance</h3>
+        <p>Recette avant livraison, puis mises à jour, correctifs et évolutions.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section dark" id="realisations">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow light">Réalisations</p>
+      <h2>Des applications <em class="cyan">livrées et en production</em>.</h2>
+    </header>
+    <div class="show reveal" data-tabs>
+      <div class="tabs" role="tablist" aria-label="Projets">
+        <button role="tab" id="tab-domy" aria-controls="pan-domy" aria-selected="true">Domy</button>
+        <button role="tab" id="tab-chellal" aria-controls="pan-chellal" aria-selected="false" tabindex="-1">Chellal</button>
+        <button role="tab" id="tab-sucree" aria-controls="pan-sucree" aria-selected="false" tabindex="-1">Maison Sucrée</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pan-domy" aria-labelledby="tab-domy">
+        <div class="shot"><img src="assets/img/projet-domy.webp" alt="Domy sur mobile, tablette et ordinateur" width="480" height="340" loading="lazy"></div>
+        <div class="story">
+          <p class="tag">Services à domicile</p>
+          <h3>Domy, la mise en relation entre clientes et esthéticiennes</h3>
+          <dl>
+            <dt>Besoin</dt><dd>Réunir clients et professionnelles dans une même application, avec géolocalisation, disponibilités en temps réel et paiement sécurisé.</dd>
+            <dt>Solution</dt><dd>Application React Native avec une interface client, une interface professionnelle et un back-office de modération.</dd>
+          </dl>
+          <ul class="chips"><li>React Native</li><li>Géolocalisation</li><li>Paiement</li></ul>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pan-chellal" aria-labelledby="tab-chellal" hidden>
+        <div class="shot"><img src="assets/img/projet-chellal.webp" alt="Plateforme Chellal sur mobile et ordinateur" width="480" height="340" loading="lazy"></div>
+        <div class="story">
+          <p class="tag">Santé et pharmacie</p>
+          <h3>Chellal, trouver ses médicaments et joindre sa pharmacie</h3>
+          <dl>
+            <dt>Besoin</dt><dd>Des patients sans visibilité sur la disponibilité des médicaments et des pharmacies sans outil numérique.</dd>
+            <dt>Solution</dt><dd>Carte interactive, notifications en temps réel, échange direct patient-pharmacien et suivi des stocks côté professionnel.</dd>
+          </dl>
+          <ul class="chips"><li>Web et mobile</li><li>Géolocalisation</li><li>Temps réel</li></ul>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pan-sucree" aria-labelledby="tab-sucree" hidden>
+        <div class="shot"><img src="assets/img/projet-maison-sucree.webp" alt="Système de caisse Maison Sucrée sur tablette, ordinateur et mobile" width="480" height="340" loading="lazy"></div>
+        <div class="story">
+          <p class="tag">Pâtisserie haut de gamme</p>
+          <h3>Maison Sucrée, une caisse tactile sur mesure</h3>
+          <dl>
+            <dt>Besoin</dt><dd>Encaisser vite en période d'affluence, gérer des produits périssables et des commandes événementielles.</dd>
+            <dt>Solution</dt><dd>Caisse tactile avec gestion des stocks en temps réel et module de commandes événementielles.</dd>
+          </dl>
+          <ul class="chips"><li>Interface tactile</li><li>Stocks</li><li>Point de vente</li></ul>
+        </div>
+      </div>
+    </div>
+    <p class="center"><a class="btn btn-cyan btn-lg" href="#devis" data-devis>Demander un devis gratuit <svg class="ico"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="section soft" id="secteurs">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Votre secteur</p>
+      <h2>Une application pensée pour <em class="pink">votre métier</em>.</h2>
+      <p>Voici des exemples de fonctionnalités que nous pouvons construire. Le périmètre exact se décide au cadrage.</p>
+    </header>
+    <div class="sectors reveal" data-tabs>
+      <div class="tabs light-tabs" role="tablist" aria-label="Secteurs">
+        <button role="tab" id="tab-tourisme" aria-controls="pan-tourisme" aria-selected="true">Tourisme et hôtellerie</button>
+        <button role="tab" id="tab-immo" aria-controls="pan-immo" aria-selected="false" tabindex="-1">Immobilier</button>
+        <button role="tab" id="tab-edu" aria-controls="pan-edu" aria-selected="false" tabindex="-1">Éducation</button>
+        <button role="tab" id="tab-serv" aria-controls="pan-serv" aria-selected="false" tabindex="-1">Services et santé</button>
+      </div>
+      <div class="sector" role="tabpanel" id="pan-tourisme" aria-labelledby="tab-tourisme">
+        <ul>
+          <li><strong>Réservation directe</strong><span>Chambres, tables, activités et transferts depuis le téléphone.</span></li>
+          <li><strong>Conciergerie mobile</strong><span>Demandes des clients, messagerie et notifications pendant le séjour.</span></li>
+          <li><strong>Fidélité</strong><span>Compte client, offres ciblées et historique des séjours.</span></li>
+          <li><strong>Pilotage</strong><span>Back-office pour vos équipes, relié à vos outils existants.</span></li>
+        </ul>
+        <a class="btn btn-navy" href="#devis" data-devis>Parler de mon projet</a>
+      </div>
+      <div class="sector" role="tabpanel" id="pan-immo" aria-labelledby="tab-immo" hidden>
+        <ul>
+          <li><strong>Catalogue de biens</strong><span>Recherche, filtres, carte et favoris.</span></li>
+          <li><strong>Visites</strong><span>Prise de rendez-vous et rappels automatiques.</span></li>
+          <li><strong>Suivi commercial</strong><span>Demandes centralisées dans votre CRM.</span></li>
+          <li><strong>Espace acquéreur</strong><span>Avancement, documents et échanges.</span></li>
+        </ul>
+        <p class="ref">Référence du secteur : Sarouty (site web et Zoho CRM).</p>
+        <a class="btn btn-navy" href="#devis" data-devis>Parler de mon projet</a>
+      </div>
+      <div class="sector" role="tabpanel" id="pan-edu" aria-labelledby="tab-edu" hidden>
+        <ul>
+          <li><strong>Espace apprenant</strong><span>Cours, devoirs et progression sur mobile.</span></li>
+          <li><strong>Lien avec les familles</strong><span>Absences, notes et annonces en notification.</span></li>
+          <li><strong>Espace enseignant</strong><span>Suivi des classes et retours aux élèves.</span></li>
+          <li><strong>Assistance IA</strong><span>Correction et recommandations personnalisées.</span></li>
+        </ul>
+        <p class="ref">Référence du secteur : Remedia (application web avec IA).</p>
+        <a class="btn btn-navy" href="#devis" data-devis>Parler de mon projet</a>
+      </div>
+      <div class="sector" role="tabpanel" id="pan-serv" aria-labelledby="tab-serv" hidden>
+        <ul>
+          <li><strong>Mise en relation</strong><span>Profils, disponibilités et réservation.</span></li>
+          <li><strong>Géolocalisation</strong><span>Trouver le prestataire ou le point de service le plus proche.</span></li>
+          <li><strong>Paiement</strong><span>Règlement intégré au parcours.</span></li>
+          <li><strong>Suivi</strong><span>Notifications et historique des interventions.</span></li>
+        </ul>
+        <p class="ref">Références mobiles : Domy et Chellal.</p>
+        <a class="btn btn-navy" href="#devis" data-devis>Parler de mon projet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="section" id="methode">
+  <div class="wrap method">
+    <header class="head left reveal">
+      <p class="eyebrow">Notre méthode</p>
+      <h2>Trois blocs, <em class="pink">validés par vos équipes</em>.</h2>
+      <p>Chaque bloc passe par une démo et une validation écrite. Vous payez ce que vous avez vu fonctionner.</p>
+      <a class="btn btn-navy btn-lg" href="#devis" data-devis>Demander un devis gratuit</a>
+    </header>
+    <ol class="steps" data-progress>
+      <li class="reveal">
+        <span class="num">1</span>
+        <div><p class="dur">1 semaine</p><h3>Cadrage UX et UI</h3><p>3 à 4 ateliers avec vos équipes. Vous repartez avec un périmètre écrit, un prototype cliquable, un calendrier et un devis.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">2</span>
+        <div><p class="dur">2 à 12 semaines</p><h3>Développement par blocs</h3><p>Des blocs de 2 semaines, avec démo à la fin de chacun. Vous continuez ou vous ajustez.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="num">3</span>
+        <div><p class="dur">1 semaine + support</p><h3>Lancement et transfert</h3><p>Publication sur les stores, formation, transfert du code source et de la propriété intellectuelle, 15 à 30 jours de support offerts.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section soft">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Comparatif</p>
+      <h2>Ce que vous obtenez <em class="cyan">avec MONARK IT</em>.</h2>
+    </header>
+    <div class="table-scroll reveal" tabindex="0" role="region" aria-label="Tableau comparatif">
+      <table>
+        <thead><tr><th scope="col">Critère</th><th scope="col" class="us">MONARK IT</th><th scope="col">Freelance isolé</th><th scope="col">Agence marketing</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Cadrage UX/UI avant développement</th><td class="us"><svg class="ico yes" role="img" aria-label="Oui"><use href="#i-check"/></svg></td><td><svg class="ico no" role="img" aria-label="Non"><use href="#i-cross"/></svg></td><td><svg class="ico no" role="img" aria-label="Non"><use href="#i-cross"/></svg></td></tr>
+          <tr><th scope="row">Code documenté et tests</th><td class="us"><svg class="ico yes" role="img" aria-label="Oui"><use href="#i-check"/></svg></td><td>Variable</td><td>Sous-traité</td></tr>
+          <tr><th scope="row">Transfert du code et de la propriété intellectuelle</th><td class="us"><svg class="ico yes" role="img" aria-label="Oui"><use href="#i-check"/></svg></td><td><svg class="ico yes" role="img" aria-label="Oui"><use href="#i-check"/></svg></td><td>Parfois</td></tr>
+          <tr><th scope="row">Intégrations CRM, Zoho, ERP</th><td class="us">Zoho Partner</td><td><svg class="ico no" role="img" aria-label="Non"><use href="#i-cross"/></svg></td><td><svg class="ico no" role="img" aria-label="Non"><use href="#i-cross"/></svg></td></tr>
+          <tr><th scope="row">Support après livraison</th><td class="us">15 à 30 jours offerts</td><td><svg class="ico no" role="img" aria-label="Non"><use href="#i-cross"/></svg></td><td>Payant</td></tr>
+          <tr><th scope="row">Engagement sur les délais</th><td class="us">Écrit, avec compensation si le retard vient de nous</td><td>Sans engagement écrit</td><td>Sans engagement écrit</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS + TEAM -->
+<section class="section">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Avis clients</p>
+      <h2>Ce que disent <em class="pink">nos clients</em>.</h2>
+      <p><a class="link-dark" href="https://g.page/monark-it" target="_blank" rel="noopener">Voir les avis publics sur Google</a></p>
+    </header>
+    <div class="reviews">
+      <figure class="review reveal">
+        <blockquote>« Excellent accompagnement, ponctualité et toujours à l'écoute. »</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">S</span><span><strong>Sarra</strong>Gérante, Medica · projet Chellal · Sortlist</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <blockquote>« Notre partenaire de confiance pour toutes les solutions IT, applications web et mobiles. Les essayer, c'est les adopter. »</blockquote>
+        <figcaption><img src="assets/img/avis-jordan.webp" alt="" width="52" height="52" loading="lazy"><span><strong>Jordan Roger</strong>JK Agency</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <blockquote>« Une collaboration très satisfaisante avec MONARKIT, sur des prestations de qualité livrées à de grands comptes américains, parmi les réalisations les plus marquantes de ma carrière. »</blockquote>
+        <figcaption><img src="assets/img/avis-saad.webp" alt="" width="52" height="52" loading="lazy"><span><strong>Saad Khoudmi</strong>Web Architect · ex-Airbnb, ex-PayFit</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <blockquote>« MONARK IT est une entreprise sérieuse, professionnelle et à l'écoute de ses clients. La qualité des prestations, la réactivité des équipes et l'accompagnement proposé sont particulièrement appréciables. »</blockquote>
+        <figcaption><img src="assets/img/avis-yassir.webp" alt="" width="52" height="52" loading="lazy"><span><strong>Yassir Ameziane</strong>Natalion</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="team reveal">
+      <img class="team-photo" src="assets/img/atelier-monarkit.webp" alt="Atelier animé par MONARK IT" width="1100" height="711" loading="lazy">
+      <div>
+        <p class="eyebrow">Qui pilote votre projet</p>
+        <h2>Vous parlez à ceux qui <em class="cyan">livrent</em>.</h2>
+        <ul class="people">
+          <li><img src="assets/img/salim-el-bouanani.webp" alt="" width="72" height="72" loading="lazy"><span><strong>Salim EL BOUANANI</strong>Directeur des opérations · architecture, pilotage et qualité</span></li>
+          <li><img src="assets/img/abdelhak-sabri.webp" alt="" width="72" height="72" loading="lazy"><span><strong>Abdelhak SABRI</strong>Directeur général · relation client et engagements</span></li>
+        </ul>
+        <a class="btn btn-navy btn-lg" href="#devis" data-devis>Demander un devis gratuit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section soft" id="faq">
+  <div class="wrap faq">
+    <header class="head left reveal">
+      <p class="eyebrow">Questions fréquentes</p>
+      <h2>Avant de <em class="pink">vous lancer</em>.</h2>
+      <p>Une autre question ? <a class="link-dark" href="https://wa.me/212666778023" target="_blank" rel="noopener" data-track="click_whatsapp">Écrivez-nous sur WhatsApp</a>.</p>
+    </header>
+    <div class="qa reveal">
+      <details name="faq" open><summary>Combien coûte une application mobile ?</summary><p>Le budget dépend du nombre d'écrans, des fonctionnalités, du design, des intégrations, du back-office et de la technologie choisie. Après le cadrage, vous recevez un devis sur un périmètre écrit. Une première version limitée aux fonctions essentielles (MVP) permet de démarrer puis d'enrichir.</p></details>
+      <details name="faq"><summary>Comment évitez-vous les dépassements de budget ?</summary><p>Le périmètre est cadré et validé avant le code, et le prix est fixé sur cette base. Si un changement important modifie le périmètre, nous le chiffrons et vous décidez avant qu'il soit réalisé.</p></details>
+      <details name="faq"><summary>En combien de temps l'application est-elle prête ?</summary><p>Comptez environ 1 semaine de cadrage, 2 à 12 semaines de développement selon la complexité, puis 1 semaine de lancement. Vous suivez l'avancement par une démo toutes les deux semaines.</p></details>
+      <details name="faq"><summary>Natif ou multiplateforme : que choisir ?</summary><p>React Native ou Flutter permettent souvent de lancer plus vite sur iOS et Android avec une seule base de code. Le natif se justifie pour des besoins particuliers de performance ou d'accès au téléphone. Nous vous recommandons une option au cadrage.</p></details>
+      <details name="faq"><summary>Vous occupez-vous de l'App Store et de Google Play ?</summary><p>Oui. Nous préparons et publions l'application sur les deux stores.</p></details>
+      <details name="faq"><summary>Le code source m'appartient-il ?</summary><p>Oui. Le code source et la propriété intellectuelle vous sont transférés à la fin du contrat.</p></details>
+      <details name="faq"><summary>Pouvez-vous reprendre une application existante ?</summary><p>Oui. Nous auditons l'application, identifions les problèmes de performance, d'ergonomie ou de stabilité, puis proposons un plan d'amélioration ou de refonte.</p></details>
+      <details name="faq"><summary>Que se passe-t-il après la mise en ligne ?</summary><p>15 à 30 jours de support sont offerts. Nous proposons ensuite la maintenance : correctifs, mises à jour des systèmes et nouvelles fonctionnalités.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="contact">
+  <div class="wrap final-in">
+    <div>
+      <p class="eyebrow light">Parlons de votre application</p>
+      <h2>Repartez avec un plan, un budget et un calendrier.</h2>
+      <p>Visio de 30 minutes avec un responsable senior, compte-rendu écrit sous 48 h. Vous le gardez, que vous signiez ou non.</p>
+      <ul class="contact-list">
+        <li><a href="tel:+212666778023" data-track="click_phone"><svg class="ico"><use href="#i-phone"/></svg>+212 666 778 023</a></li>
+        <li><a href="https://wa.me/212666778023" target="_blank" rel="noopener" data-track="click_whatsapp"><svg class="ico"><use href="#i-chat"/></svg>Discuter sur WhatsApp</a></li>
+      </ul>
+    </div>
+    <div class="form-card" id="devis">
+      <div class="form-head">
+        <h2>Demandez votre devis gratuit</h2>
+        <p>Réponse sous 2 h ouvrées. Sans engagement.</p>
+      </div>
+      <form class="lead-form" novalidate>
+        <div class="field">
+          <label for="f-nom">Nom complet</label>
+          <input id="f-nom" name="nom" type="text" autocomplete="name" required>
+          <small class="err">Indiquez votre nom.</small>
+        </div>
+        <div class="field">
+          <label for="f-societe">Société</label>
+          <input id="f-societe" name="societe" type="text" autocomplete="organization" required>
+          <small class="err">Indiquez votre société ou organisme.</small>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="f-tel">Téléphone</label>
+            <input id="f-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+212 6…" required>
+            <small class="err">Numéro à 8 chiffres minimum.</small>
+          </div>
+          <div class="field">
+            <label for="f-email">E-mail professionnel</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="vous@pro.ma" required>
+            <small class="err">Adresse e-mail invalide.</small>
+            <small class="hint" hidden>Une adresse pro accélère le traitement.</small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-type">Type de projet</label>
+          <select id="f-type" name="type_projet" required>
+            <option value="">Sélectionner</option>
+            <option>Nouvelle application iOS et Android</option>
+            <option>Application iOS</option>
+            <option>Application Android</option>
+            <option>Refonte ou reprise d'une application</option>
+            <option>Je ne sais pas encore</option>
+          </select>
+          <small class="err">Choisissez un type de projet.</small>
+        </div>
+        <div class="field">
+          <label for="f-besoin">Votre besoin en quelques mots</label>
+          <textarea id="f-besoin" name="besoin" rows="3" placeholder="Ex. : application de réservation pour nos clients" required></textarea>
+          <small class="err">Décrivez brièvement votre besoin.</small>
+        </div>
+        <input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-cyan btn-lg btn-block" type="submit">Demander un devis gratuit <svg class="ico"><use href="#i-arrow"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="legal">En envoyant ce formulaire, vous acceptez d'être recontacté au sujet de votre projet. <a href="https://solutions.monarkit.net/politique-de-confidentialite/" target="_blank" rel="noopener">Politique de confidentialité</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <img src="assets/img/logo-monarkit-blanc.svg" alt="MONARK IT" width="170" height="32" loading="lazy">
+      <p>Applications mobiles, web et IA sur mesure.</p>
+    </div>
+    <address>
+      Bureau 18, 5ᵉ étage, Centre d'affaires Bergis, Av. My Abdellah, Marrakech<br>
+      Doha, Qatar<br>
+      <a href="mailto:contact@monarkit.net">contact@monarkit.net</a> · <a href="tel:+212666778023" data-track="click_phone">+212 666 778 023</a>
+    </address>
+    <p class="copy">© 2026 MONARK IT · <a href="https://solutions.monarkit.net/politique-de-confidentialite/" target="_blank" rel="noopener">Confidentialité</a> · <a href="https://solutions.monarkit.net/mentions-legales/" target="_blank" rel="noopener">Mentions légales</a></p>
+  </div>
+</footer>
+
+<dialog class="modal" id="devis-modal" aria-label="Demande de devis gratuit">
+  <button class="modal-x" type="button" aria-label="Fermer"><svg class="ico"><use href="#i-cross"/></svg></button>
+  <div class="form-card" data-form-clone></div>
+</dialog>
+
+<div class="dock off" aria-label="Contact rapide">
+  <a href="tel:+212666778023" data-track="click_phone"><svg class="ico"><use href="#i-phone"/></svg>Appeler</a>
+  <a href="https://wa.me/212666778023" target="_blank" rel="noopener" data-track="click_whatsapp"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp</a>
+  <a class="primary" href="#devis" data-devis>Devis gratuit</a>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

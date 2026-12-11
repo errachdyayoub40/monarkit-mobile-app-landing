@@ -1,0 +1,41 @@
+*{animation:none!important;transition:none!important}
+html,body{margin:0;padding:0;overflow:hidden;background:#07131f}
+body{width:100vw;height:100vh}
+#stage{position:relative;width:100vw;height:100vh;overflow:hidden}
+.panel{position:absolute;overflow:hidden;visibility:hidden}
+.slide{position:absolute;inset:0;overflow:hidden}
+.box{position:absolute;left:50%;top:50%;transform-origin:0 0}
+.abs{position:absolute;max-width:none}
+.photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.ph{position:absolute;width:284px;height:576px}
+.ph .phone{position:absolute;left:0;right:auto;top:0;translate:none;scale:1;margin:0;zoom:1}
+.ph .move{position:absolute;inset:0}
+.note{position:absolute;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:#fff;color:#1f2a33;box-shadow:0 24px 40px -18px rgba(0,0,0,.45);font-size:15px;line-height:1.35}
+.note i{flex:none;width:40px;height:40px;border-radius:12px}
+.note b{display:block;font-weight:600}
+.note small{display:block;color:#707886;font-size:13px}
+.say{position:absolute;margin:0;color:#fff;font-size:34px;font-weight:600;line-height:1.2;letter-spacing:-.02em}
+.icon{position:absolute;display:grid;place-items:center;width:116px;height:116px;border-radius:28px;background:#fff;box-shadow:0 26px 40px -16px rgba(0,0,0,.5)}
+.icon img{width:72px}
+.pill{position:absolute;z-index:2;padding:9px 20px;border-radius:99px;background:#022134;color:#fff;font-size:16px;font-weight:500}
+.swatches{position:absolute;left:34px;top:345px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.swatches i{width:108px;height:80px;border-radius:16px}
+.caps{position:absolute;left:110px;top:60px;width:580px;margin:0;text-align:center;text-transform:uppercase;color:#022134;font-size:31px;font-weight:600;line-height:1.25}
+.giant{position:absolute;left:190px;top:270px;color:#0b72b5;font-size:310px;font-weight:600!important;line-height:1;letter-spacing:-.05em}
+.shape{position:absolute;width:74px;height:74px;background:#022134;clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%)}
+.poster{position:absolute;left:40px;top:150px;margin:0;color:#022134;font-size:62px;font-weight:700;line-height:1.08;letter-spacing:-.03em}
+.sticker{position:absolute;display:grid;place-items:center;border-radius:50%;box-shadow:0 20px 34px -18px rgba(0,0,0,.5);text-align:center}
+.sticker::before{content:"";position:absolute;inset:9px;border-radius:50%;border:2px dashed currentColor;opacity:.45}
+.sticker b{font-size:24px;font-weight:700}
+.feed{position:absolute;left:60px;top:130px;display:flex;gap:26px}
+.feed figure{width:330px;margin:0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 44px -28px rgba(2,33,52,.55)}
+.feed img{width:330px;height:260px;object-fit:cover;max-width:none}
+.feed figcaption{padding:16px 20px 20px;color:#707886;font-size:15px}
+.feed figcaption b{display:block;color:#1f2a33;font-size:20px;font-weight:600}
+.list{position:absolute;left:56px;top:110px;margin:0;padding:0;list-style:none;color:#022134;font-size:39px;font-weight:600;line-height:1.75;letter-spacing:-.02em}
+.list li:nth-child(2n){color:#0b72b5}
+/* title layer, only used for the stand-alone version of the video */
+#title{position:absolute;inset:0;z-index:999;display:none;flex-direction:column;align-items:center;justify-content:center;background:rgba(2,10,18,.6);color:#fff;text-align:center}
+#title h1{margin:0;color:#fff;font-size:96px;font-weight:500;line-height:1.15;letter-spacing:-.02em}
+#title span{display:grid;place-items:center;width:84px;height:84px;margin-top:34px;border-radius:50%;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.28)}
+#title .ico{width:30px;height:30px;rotate:90deg}

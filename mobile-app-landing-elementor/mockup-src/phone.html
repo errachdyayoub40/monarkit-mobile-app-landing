@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;src:url(../../mobile-app-landing/assets/fonts/poppins-400.woff2);font-weight:400}
+@font-face{font-family:P;src:url(../../mobile-app-landing/assets/fonts/poppins-500.woff2);font-weight:500}
+@font-face{font-family:P;src:url(../../mobile-app-landing/assets/fonts/poppins-600.woff2);font-weight:600}
+@font-face{font-family:P;src:url(../../mobile-app-landing/assets/fonts/poppins-700.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;width:520px;height:920px;overflow:hidden;font-family:P,sans-serif}
+.stage{width:520px;height:920px;display:grid;place-items:center;perspective:1700px}
+.phone{position:relative;width:372px;height:780px;border-radius:62px;padding:13px;
+ background:linear-gradient(135deg,#5b5b60,#2a2a2d 30%,#4a4a4f 55%,#1d1d20 80%,#58585d);
+ transform:rotateY(-17deg) rotateX(4deg) rotateZ(2.5deg);
+ box-shadow:7px 0 0 #3b3b3f,12px 3px 0 #202023,40px 50px 70px rgba(0,0,0,.45),inset 0 0 0 2px #77777c}
+.phone::before{content:"";position:absolute;right:-15px;top:200px;width:5px;height:80px;border-radius:3px;background:#3a3a3e}
+.screen{position:relative;width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff}
+.island{position:absolute;top:12px;left:50%;translate:-50% 0;width:110px;height:32px;border-radius:20px;background:#000;z-index:9}
+.status{height:54px;display:flex;justify-content:space-between;align-items:center;padding:6px 30px 0;font-size:14px;font-weight:600}
+.status i{display:flex;gap:5px;align-items:center;font-style:normal}
+.status b{display:inline-block;width:24px;height:11px;border:1.5px solid currentColor;border-radius:3px;position:relative}
+.status b::after{content:"";position:absolute;inset:1px;right:5px;background:currentColor;border-radius:1px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:78px;display:flex;justify-content:space-around;padding:10px 6px 0;background:#fff;border-top:1px solid #eef0f3;font-size:10px;color:#9aa3af}
+.tabs span{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tabs .on{color:var(--c)}
+.home{position:absolute;bottom:8px;left:50%;translate:-50% 0;width:120px;height:5px;border-radius:3px;background:#111}
+.body{padding:4px 18px 0}
+.card{background:#fff;border:1px solid #eceff3;border-radius:16px;padding:14px}
+h1{font-size:21px;line-height:1.2;font-weight:600;color:#101828}
+.muted{color:#8b95a3;font-size:12px}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 10px;font-size:14px;font-weight:600;color:#101828}
+.sec small{font-size:11px;font-weight:500;color:var(--c)}
+.bar{height:6px;border-radius:4px;background:#edf0f4;overflow:hidden}.bar i{display:block;height:100%;border-radius:4px;background:var(--c)}
+
+/* ---------- MONARK CORE ---------- */
+.core{--c:#105D90;background:#f4f4f4}
+.core .top{background:#061A40;color:#fff;padding:0 18px 70px}
+.core .top .status{padding:6px 12px 0}
+.core .brand{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.core .brand img{height:30px}
+.core .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#69C9CA,#4989FD);display:grid;place-items:center;font-size:13px;font-weight:600}
+.core .hi{margin-top:18px;font-size:20px;font-weight:600}
+.core .hi+p{font-size:12px;color:#a9b6cc;margin-top:2px}
+.core .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:-56px 18px 0}
+.core .stat{background:#fff;border-radius:14px;padding:12px;box-shadow:0 10px 24px -14px rgba(6,26,64,.35)}
+.core .stat p{font-size:11px;color:#6b7280}
+.core .stat b{display:block;font-size:22px;color:#101828;margin-top:2px}
+.core .up{font-size:10px;font-weight:600;color:#22543D;background:#C6F6D5;border-radius:10px;padding:1px 7px}
+.core .proj{display:flex;flex-direction:column;gap:9px}
+.core .proj .card{padding:12px 13px;display:grid;gap:7px}
+.core .proj .row{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;color:#101828}
+.core .badge{font-size:10px;font-weight:600;border-radius:10px;padding:2px 8px}
+.core .b1{background:#B6E9D8;color:#22543D}.core .b2{background:#FEEBCB;color:#744210}.core .b3{background:#BEE3F8;color:#1a4a6b}
+.core .meta{display:flex;justify-content:space-between;font-size:11px;color:#8b95a3}
+.core .team{display:flex}.core .team i{width:22px;height:22px;border-radius:50%;border:2px solid #fff;margin-left:-6px;display:block}
+.core .team i:first-child{margin-left:0}
+
+/* ---------- FORMATION MEDICALE ---------- */
+.med{--c:#c0395f;background:#fbf7f8}
+.med .head{display:flex;justify-content:space-between;align-items:center;padding:6px 18px 0}
+.med .logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px;color:#3b0d1d}
+.med .logo span{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#7a1f3d,#e0567f);display:grid;place-items:center;color:#fff}
+.med .bell{width:36px;height:36px;border-radius:12px;background:#fff;border:1px solid #f0e4e8;display:grid;place-items:center;color:#3b0d1d;position:relative}
+.med .bell::after{content:"";position:absolute;top:8px;right:9px;width:7px;height:7px;border-radius:50%;background:#e0567f}
+.med .search{margin:14px 18px 0;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #f0e4e8;border-radius:12px;padding:10px 12px;font-size:12px;color:#a7929a}
+.med .live{margin:14px 18px 0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 14px 30px -18px rgba(122,31,61,.5)}
+.med .thumb{position:relative;height:150px;background:radial-gradient(circle at 75% 30%,rgba(255,255,255,.25),transparent 40%),linear-gradient(135deg,#4a0f24,#9b2c50 55%,#e0567f);display:grid;place-items:center}
+.med .thumb svg.hrt{position:absolute;right:-10px;bottom:-14px;width:120px;height:120px;stroke:rgba(255,255,255,.18);stroke-width:1.2}
+.med .ecg{position:absolute;left:0;right:0;top:62px;height:40px;width:100%;stroke:rgba(255,255,255,.55);stroke-width:2}
+.med .play{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;color:#9b2c50;z-index:2}
+.med .play svg{fill:currentColor;width:20px;height:20px;margin-left:3px}
+.med .tagl{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;background:#ff3b5c;color:#fff;font-size:10px;font-weight:700;letter-spacing:.08em;padding:3px 9px;border-radius:8px}
+.med .tagl::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff}
+.med .viewers{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.35);color:#fff;font-size:10px;padding:3px 9px;border-radius:8px}
+.med .live-t{padding:12px 14px 14px}
+.med .live-t p{font-size:11px;font-weight:600;color:#c0395f;text-transform:uppercase;letter-spacing:.06em}
+.med .live-t h2{font-size:15px;line-height:1.3;color:#2a0b16;margin-top:3px}
+.med .live-t small{display:flex;gap:6px;align-items:center;font-size:11px;color:#8b7a80;margin-top:6px}
+.med .chips{display:flex;gap:7px;padding:0 18px}
+.med .chips span{font-size:11px;font-weight:500;padding:6px 11px;border-radius:10px;background:#fff;border:1px solid #f0e4e8;color:#5b4249}
+.med .chips .on{background:#2a0b16;color:#fff;border-color:#2a0b16}
+.med .list{display:flex;flex-direction:column;gap:9px;padding:0 18px}
+.med .item{display:flex;gap:11px;align-items:center;background:#fff;border-radius:14px;padding:8px;border:1px solid #f3e9ec}
+.med .mini{width:62px;height:50px;border-radius:10px;display:grid;place-items:center;color:#fff;flex:none}
+.med .mini svg{fill:currentColor;width:14px;height:14px}
+.med .m1{background:linear-gradient(135deg,#7a1f3d,#d9577c)}.med .m2{background:linear-gradient(135deg,#1f3d7a,#5785d9)}
+.med .item b{display:block;font-size:12.5px;line-height:1.3;color:#2a0b16;font-weight:600}
+.med .item small{font-size:10.5px;color:#8b7a80}
+
+/* ---------- FRANCHISES ---------- */
+.fr{--c:#e8670f;background:#fffaf5}
+.fr .top{background:linear-gradient(160deg,#e65c2e,#fe9103);color:#fff;padding:0 18px 22px;border-radius:0 0 26px 26px}
+.fr .top .status{padding:6px 12px 0}
+.fr .row1{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.fr .who{display:flex;align-items:center;gap:10px}
+.fr .who i{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.25);border:2px solid rgba(255,255,255,.6);display:grid;place-items:center;font-style:normal;font-weight:600}
+.fr .who b{display:block;font-size:15px}.fr .who small{font-size:11px;opacity:.9}
+.fr .nb{width:36px;height:36px;border-radius:12px;background:rgba(255,255,255,.2);display:grid;place-items:center;position:relative}
+.fr .nb em{position:absolute;top:-4px;right:-4px;min-width:17px;height:17px;border-radius:9px;background:#fff;color:#e65c2e;font-size:10px;font-weight:700;font-style:normal;display:grid;place-items:center}
+.fr .news{margin-top:16px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:12px 13px}
+.fr .news p{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.fr .news h2{font-size:14.5px;line-height:1.35;margin-top:4px}
+.fr .news small{font-size:11px;opacity:.85}
+.fr .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:16px 18px 0}
+.fr .grid span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10px;font-weight:500;color:#3d2a1c}
+.fr .grid i{width:52px;height:52px;border-radius:16px;background:#fff;border:1px solid #f6e5d6;display:grid;place-items:center;color:#e8670f;box-shadow:0 8px 16px -12px rgba(232,103,15,.6)}
+.fr .grid svg{width:22px;height:22px}
+.fr .todo{display:flex;flex-direction:column;gap:9px;padding:0 18px}
+.fr .todo .card{display:flex;gap:11px;align-items:center;padding:11px 12px;border-color:#f6e5d6}
+.fr .ck{width:22px;height:22px;border-radius:7px;border:2px solid #f0c9a6;flex:none}
+.fr .ck.done{background:#2fa36b;border-color:#2fa36b;display:grid;place-items:center;color:#fff}
+.fr .ck.done svg{width:13px;height:13px;stroke-width:3}
+.fr .todo b{display:block;font-size:12.5px;color:#2b1d12;font-weight:600;line-height:1.3}
+.fr .todo small{font-size:10.5px;color:#9a8574}
+.fr .due{margin-left:auto;font-size:10px;font-weight:600;border-radius:8px;padding:2px 8px;background:#fde8d6;color:#b4520c;flex:none}
+.fr .due.ok{background:#dcf3e7;color:#1f7a4e}
+html.flat,html.flat body{width:346px;height:754px}
+html.flat .stage{width:346px;height:754px;display:block;perspective:none}
+html.flat .phone{width:346px;height:754px;padding:0;border-radius:0;transform:none;box-shadow:none;background:none}
+html.flat .phone::before,html.flat .island{display:none}
+html.flat .screen{border-radius:0}
+</style></head>
+<body><div class="stage"><div class="phone"><div class="screen" id="s"><div class="island"></div></div></div></div>
+<template id="core"><div class="core" style="height:100%">
+ <div class="top"><div class="status"><span>9:41</span><i>●●●● <b></b></i></div>
+  <div class="brand"><img src="../../../MonarkCore/Explainer-Video/public/brand/logo-wordmark.svg" alt=""><span class="av">SA</span></div>
+  <p class="hi">Bonjour, Sara</p><p>Résumé de votre activité</p></div>
+ <div class="stats">
+  <div class="stat"><p>Projets actifs</p><b>12</b><span class="up">↑ 8 %</span></div>
+  <div class="stat"><p>Jours au total</p><b>148</b><span class="up">↑ 12 %</span></div>
+ </div>
+ <div class="body">
+  <div class="sec">Staffing de la semaine <small>Voir tout</small></div>
+  <div class="card" style="display:flex;align-items:flex-end;gap:10px;height:96px;padding:12px 14px 10px">
+   <div style="flex:1;display:flex;align-items:flex-end;justify-content:space-between;height:100%">
+    <i style="width:22px;height:55%;background:#d6e4ef;border-radius:6px"></i><i style="width:22px;height:80%;background:#105D90;border-radius:6px"></i><i style="width:22px;height:65%;background:#d6e4ef;border-radius:6px"></i><i style="width:22px;height:92%;background:#105D90;border-radius:6px"></i><i style="width:22px;height:70%;background:#69C9CA;border-radius:6px"></i>
+   </div>
+   <div style="font-size:11px;color:#6b7280;line-height:1.5;width:92px"><b style="font-size:18px;color:#101828;display:block">86 %</b>taux d’occupation</div>
+  </div>
+  <div class="sec">Projets en cours <small>4 phases</small></div>
+  <div class="proj">
+   <div class="card"><div class="row">Portail clients <span class="badge b1">En cours</span></div><div class="bar"><i style="width:72%"></i></div><div class="meta"><span>72 % · 38 J/H</span><span class="team"><i style="background:#69C9CA"></i><i style="background:#4989FD"></i><i style="background:#FF6883"></i></span></div></div>
+   <div class="card"><div class="row">Application RH <span class="badge b2">Recette</span></div><div class="bar"><i style="width:88%;background:#FFB347"></i></div><div class="meta"><span>88 % · 24 J/H</span><span class="team"><i style="background:#B85BBD"></i><i style="background:#69C9CA"></i></span></div></div>
+   <div class="card"><div class="row">Refonte e-commerce <span class="badge b3">Cadrage</span></div><div class="bar"><i style="width:24%;background:#4989FD"></i></div><div class="meta"><span>24 % · 12 J/H</span><span class="team"><i style="background:#FFD79C"></i><i style="background:#4989FD"></i></span></div></div>
+  </div>
+ </div>
+ <nav class="tabs"><span class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</span><span><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Projets</span><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Staffing</span><span><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>Demandes</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Équipe</span></nav>
+ <div class="home"></div></div></template>
+
+<template id="med"><div class="med" style="height:100%">
+ <div class="status"><span>9:41</span><i>●●●● <b></b></i></div>
+ <div class="head"><div class="logo"><span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>Cardio Formation</div><div class="bell"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></div></div>
+ <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Rechercher une intervention, un expert…</div>
+ <div class="live"><div class="thumb"><svg class="ecg" viewBox="0 0 336 40" preserveAspectRatio="none"><path d="M0 22h90l8-14 10 28 10-34 9 20h60l7-10 8 14 7-4h127"/></svg><svg class="hrt" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="tagl">EN DIRECT</span><span class="viewers">1 284 participants</span><span class="play"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+  <div class="live-t"><p>Webinaire · Cardiologie interventionnelle</p><h2>Angioplastie coronaire : prise en charge des lésions complexes</h2><small><svg viewBox="0 0 24 24" style="width:13px;height:13px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Aujourd’hui, 18:00 · 60 min</small></div></div>
+ <div class="sec" style="padding:0 18px">Bibliothèque vidéo <small>Tout voir</small></div>
+ <div class="chips"><span class="on">Coronaires</span><span>Valves</span><span>Rythmologie</span><span>Imagerie</span></div>
+ <div class="sec" style="padding:0 18px;margin-top:14px">Replays récents <small>12 nouveaux</small></div>
+ <div class="list">
+  <div class="item"><span class="mini m1"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></span><div><b>TAVI : les étapes clés de l’implantation</b><small>Replay · 24 min · Valves</small></div></div>
+  <div class="item"><span class="mini m2"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></span><div><b>Pose de stent : techniques avancées</b><small>Replay · 18 min · Coronaires</small></div></div>
+ </div>
+ <nav class="tabs"><span class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</span><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Vidéos</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4"/></svg>Live</span><span><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Messages</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</span></nav>
+ <div class="home"></div></div></template>
+
+<template id="fr"><div class="fr" style="height:100%">
+ <div class="top"><div class="status"><span>9:41</span><i>●●●● <b></b></i></div>
+  <div class="row1"><div class="who"><i>KM</i><span><b>Bonjour, Karim</b><small>Franchisé · Lyon Part-Dieu</small></span></div><span class="nb"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg><em>3</em></span></div>
+  <div class="news"><p>Actualité du réseau</p><h2>Nouvelle carte d’hiver : déploiement dans tous les restaurants le 15 janvier</h2><small>Direction marketing · il y a 2 h</small></div></div>
+ <div class="grid">
+  <span><i><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></i>Formulaires</span>
+  <span><i><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></i>Documents</span>
+  <span><i><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></i>Procédures</span>
+  <span><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Messages</span>
+ </div>
+ <div class="sec" style="padding:0 18px">À faire cette semaine <small>2 sur 3</small></div>
+ <div class="todo">
+  <div class="card"><span class="ck"></span><span><b>Remonter le chiffre d’affaires hebdo</b><small>Formulaire · Finance</small></span><span class="due">Demain</span></div>
+  <div class="card"><span class="ck done"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span><b>Checklist hygiène et sécurité</b><small>Procédure · Qualité</small></span><span class="due ok">Fait</span></div>
+  <div class="card"><span class="ck done"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><span><b>Lire la note « Offre fidélité »</b><small>Actualité · Marketing</small></span><span class="due ok">Fait</span></div>
+ </div>
+ <nav class="tabs"><span class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</span><span><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Actualités</span><span><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg>Formulaires</span><span><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Messages</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</span></nav>
+ <div class="home"></div></div></template>
+<script>
+const flat=location.hash.includes('-flat');const app=location.hash.slice(1).replace('-flat','')||'core';
+if(flat){document.documentElement.classList.add('flat')}
+const s=document.getElementById('s');s.appendChild(document.getElementById(app).content.cloneNode(true));
+if(app==='core'){s.querySelectorAll('.status').forEach(e=>e.style.color='#fff')}
+if(app==='fr'){s.querySelectorAll('.status').forEach(e=>e.style.color='#fff')}
+</script>
+</body></html>

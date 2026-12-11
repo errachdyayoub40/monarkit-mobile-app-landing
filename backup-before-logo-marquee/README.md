@@ -1,0 +1,47 @@
+# MONARK IT — landing page « développement d'application mobile »
+
+Page statique (HTML, CSS, JS ; GSAP inclus en local, aucun service externe) pour la campagne Google Ads mobile.
+
+## Voir la page
+Ouvrir `index.html` dans un navigateur.
+
+## Fichiers
+| Fichier | Rôle |
+|---|---|
+| `index.html` | Page et textes |
+| `styles.css` | Design (couleurs en haut du fichier) |
+| `script.js` | Formulaires, onglets, événements de suivi |
+| `motion.js` | Animations au défilement (GSAP + ScrollTrigger, copiés dans `assets/js/`) |
+| `config.js` | **À remplir** : destination du formulaire et GTM |
+| `merci.html` | Page de confirmation, déclenche la conversion |
+| `assets/` | Images et polices |
+
+## Mise en ligne
+1. `config.js` → `formEndpoint` : URL qui reçoit les demandes (POST `multipart/form-data`, réponse 2xx).
+   Champs : `nom`, `societe`, `telephone`, `email`, `type_projet`, `besoin`, `email_type`, `page`, `gclid`, `utm_*`.
+   Si l'URL est sur un autre domaine, elle doit autoriser les requêtes CORS. Tant qu'elle est vide, **aucune demande n'est envoyée**.
+2. Prévoir un anti-spam côté serveur (la page n'a qu'un champ piège).
+3. `config.js` → `gtmId` : `GTM-WXPWNG2` (conteneur de la page actuelle).
+4. Dans GTM, créer les déclencheurs « Événement personnalisé » :
+   - `generate_lead` (conversion principale, émise sur `merci.html`)
+   - `click_phone`, `click_whatsapp` (conversions secondaires)
+   - `click_devis`, `form_start` (analyse)
+   Vérifier que les balises actuelles ne comptent pas la conversion deux fois.
+5. Héberger le dossier, par exemple sous `solutions.monarkit.net/application-mobile/`.
+6. Envoyer une demande de test et vérifier sa réception et la conversion dans Google Ads.
+
+## À valider par Monark IT avant publication
+- « 16 ans d'expérience » (la page actuelle dit aussi « 15+ depuis 2012 » ; Sortlist dit fondée en 2018).
+- « 500+ projets livrés », « 300+ clients », « 4,9/5 sur Google ».
+- « Réponse sous 2 h ouvrées », « 15 à 30 jours de support offerts », compensation en cas de retard.
+- Numéro `+212 666 778 023`.
+- Textes des fiches par secteur (exemples de fonctionnalités, pas des projets réalisés).
+- Les trois téléphones du haut montrent une application de paiement fictive, dessinée pour cette page (style inspiré d'une référence, sans en reprendre le logo, les textes ni les images).
+- Écrans de téléphone et cartes de fonctionnalités : exemples dessinés (noms, prix et chiffres fictifs), signalés comme tels sur la page.
+- Mise en page inspirée de https://az-italic.webflow.io/ ; aucun texte, image ou code n'en est repris.
+- « Projet piloté depuis Marrakech » et « un interlocuteur du premier atelier à la production » ; visio de 30 minutes et compte-rendu sous 48 h.
+- Autorisation d'afficher les avis, logos partenaires et photos. L'avis « Sarra, Medica » vient de Sortlist.
+- Politique de confidentialité : elle doit couvrir ce formulaire et le suivi publicitaire.
+
+## Sources du contenu
+solutions.monarkit.net, monarkit.net/fr/services/developpement-mobile, sortlist.com/agency/monarkit (consultés le 28/11/2026).

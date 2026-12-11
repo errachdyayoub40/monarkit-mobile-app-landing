@@ -1,0 +1,30 @@
+
+<main class="thanks">
+  <div class="form-card">
+    <img src="assets/img/logo-monarkit-couleur.png" alt="MONARK IT" width="190" height="38">
+    <h1>Merci, votre demande est bien reçue.</h1>
+    <p>Nous vous recontactons sous 2 h ouvrées. Pour une réponse immédiate, appelez le <a class="link-dark" href="tel:+212666778023">+212 666 778 023</a>.</p>
+    <a class="btn btn-navy" href="index.html">Retour à la page</a>
+  </div>
+</main>
+
+<script>
+  // La conversion n'est déclenchée qu'après un envoi réussi, et une seule fois.
+  (function () {
+    var lead, cfg = window.MIT_CONFIG || {};
+    try {
+      lead = JSON.parse(sessionStorage.getItem("mit_lead"));
+      sessionStorage.removeItem("mit_lead");
+    } catch (e) {}
+    if (!lead) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "generate_lead", type_projet: lead.type_projet, email_type: lead.email_type });
+    if (cfg.gtmId) {
+      window.dataLayer.push({ event: "gtm.js", "gtm.start": Date.now() });
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(cfg.gtmId);
+      document.head.appendChild(s);
+    }
+  })();
+</script>

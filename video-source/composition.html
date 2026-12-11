@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../mobile-app-landing/styles.css">
+<link rel="stylesheet" href="composition.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.7l1.5 4.3-2 1.4a12 12 0 006 6l1.4-2 4.3 1.5v2.7a2.1 2.1 0 01-2.3 2.1A16.5 16.5 0 014.5 5.8a2.1 2.1 0 012.1-2.3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 00-7.3 12.8L3.5 20.5l4.3-1.2A8.5 8.5 0 1012 3.5z"/><path d="M8.8 9c0 3.400 2.8 6.2 6.200 6.2"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 5h3"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M5 17v-5a7 7 0 0114 0v5zM8 3.5L9.8 6.2M16 3.5l-1.800 2.7M9.5 11.5h.01M14.5 11.5h.01M8 17v3.5M16 17v3.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.5L16 4.500a2.1 2.100 0 013 3L8 18.500zM14 6.5l3.5 3.5"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="6.5" rx="2"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="2"/><path d="M7.5 7.2h.01M7.5 16.700h.01"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M12 15.500V4M7.500 8.500L12 4l4.500 4.500M4.500 14v4a2 2 0 002 2h11a2 2 0 002-2v-4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 00-14.500-4.500L4 8.500M4 4v4.500h4.500M4 13a8 8 0 0014.500 4.500l1.5-2M20 20v-4.500h-4.500"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.500 3v5.500c0 4.500-3.100 8-7.500 9.500-4.400-1.500-7.500-5-7.500-9.500V6zM8.800 12l2.2 2.2 4.200-4.4"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3.5 19V6M3.5 15h17M20.5 19v-6a3 3 0 00-3-3H11v5M7.2 12.2h.01"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9L12 4.5 21.5 9 12 13.5zM6.500 11v5c0 1.5 2.500 3 5.500 3s5.500-1.5 5.500-3v-5M21.500 9v6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-bubble" viewBox="0 0 24 24"><path d="M5 5h14a2 2 0 012 2v8a2 2 0 01-2 2h-8l-5 4v-4H5a2 2 0 01-2-2V7a2 2 0 012-2zM8 11h.01M12 11h.01M16 11h.01"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0112 0v5.5l1.5 2h-15zM10 21h4"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 14.5h3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21c-4.5-5-7-8-7-11a7 7 0 0114 0c0 3-2.500 6-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 48 48"><path d="M3 22.500a19 19 0 0138 0zM45 25.500a19 19 0 01-38 0z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M8 20V5M4 9l4-4 4 4M16 4v15M12 15l4 4 4-4"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.200"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.500"/><path d="M5 15V6a2 2 0 012-2h8"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.500 8h13l-1 12.500h-11zM9 10V7a3 3 0 016 0v3"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M4.500 17v-5l2-5.500h11l2 5.500v5zM4.500 12h15M7.500 17v2.500M16.500 17v2.500"/></symbol>
+  <symbol id="i-nfc" viewBox="0 0 24 24"><path d="M7 8.500c2 2 2 5 0 7M11.500 6c3.500 3.500 3.500 8.500 0 12M16 3.500c5 5 5 12 0 17"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20c-5-3.500-8.500-6.700-8.500-10.600A4.400 4.400 0 0112 7a4.400 4.400 0 018.500 2.400c0 3.900-3.500 7.100-8.500 10.600z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.500 20c1.200-4 4-5.500 7.500-5.500s6.300 1.500 7.500 5.500"/></symbol>
+</svg>
+<div id="stage">
+<section class="panel" data-start="-0.65" data-a="0" data-b="50" data-from="right"><div class="slide" style="background:linear-gradient(135deg,#022134 35%,#0b72b5)"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><img class="abs" src="../mobile-app-landing/assets/img/logo-monarkit-blanc.svg" style="left:48px;top:46px;width:330px"><img class="abs move" src="../mobile-app-landing/assets/img/app-domy-iphone.webp" style="left:150px;top:120px;width:560px" data-dx="-7" data-dy="-16" data-rot="0" data-zoom="0.012"></div></div></section>
+<section class="panel" data-start="-0.65" data-a="50" data-b="75" data-from="right"><div class="slide" style="background:#f27a9e"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><div class="note move" style="left:44px;top:120px;width:312px" data-dx="0" data-dy="-9" data-rot="0" data-zoom="0"><i style="background:#32a3e4"></i><span><b>Réservation confirmée</b><small>à l'instant</small></span></div><div class="note move" style="left:70px;top:212px;width:300px" data-dx="0" data-dy="-14" data-rot="0" data-zoom="0"><i style="background:#fe9103"></i><span><b>Paiement reçu</b><small>5 550 DH</small></span></div><p class="say" style="left:44px;bottom:60px;width:320px">Chaque réservation, en direct.</p></div></div></section>
+<section class="panel" data-start="-0.65" data-a="75" data-b="100" data-from="right"><div class="slide" style="background:#222"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><img class="photo" src="../mobile-app-landing/assets/img/atelier-monarkit.webp" style="object-position:38% 50%" data-dx="0" data-dy="0" data-rot="0" data-zoom="0.035"><div class="icon move" style="left:236px;top:230px" data-dx="0" data-dy="-10" data-rot="7" data-zoom="0"><img src="../mobile-app-landing/assets/img/favicon.png"></div></div></div></section>
+<section class="panel" data-start="1.15" data-a="0" data-b="50" data-from="right"><div class="slide" style="background:#eef2f6"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><img class="abs move" src="../mobile-app-landing/assets/img/projet-chellal.webp" style="left:20px;top:10px;width:790px;mix-blend-mode:multiply" data-dx="-12" data-dy="0" data-rot="0" data-zoom="0.025"><span class="pill" style="left:44px;top:40px">Chellal · santé et pharmacie</span></div></div></section>
+<section class="panel" data-start="1.35" data-a="50" data-b="82" data-from="right"><div class="slide" style="background:#111"><div class="box" data-w="500" data-h="570" style="width:500px;height:570px"><img class="photo" src="../mobile-app-landing/assets/img/equipe-monarkit.webp" style="object-position:52% 55%" data-dx="0" data-dy="0" data-rot="0" data-zoom="0.035"></div></div></section>
+<section class="panel" data-start="1.55" data-a="82" data-b="100" data-from="down"><div class="slide" style="background:#fff"><div class="box" data-w="300" data-h="570" style="width:300px;height:570px"><div class="abs" style="left:0;top:0;width:300px;height:285px;background:#5bc2d7"></div><div class="icon move" style="left:92px;top:84px" data-dx="0" data-dy="0" data-rot="-9" data-zoom="0"><img src="../mobile-app-landing/assets/img/favicon.png"></div><div class="swatches move" data-dy="-12"><i style="background:#022134"></i><i style="background:#32a3e4"></i><i style="background:#f27a9e"></i><i style="background:#fe9103"></i></div></div></div></section>
+<section class="panel" data-start="2.45" data-a="0" data-b="50" data-from="up"><div class="slide" style="background:#f4f8fc"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><p class="caps move" data-dy="-5">Une application claire, rapide et pensée pour vos utilisateurs</p><b class="giant move" data-dx="0" data-dy="-34" data-rot="0" data-zoom="0">Aa</b><i class="shape move" style="left:110px;top:270px" data-dx="0" data-dy="-8" data-rot="30" data-zoom="0"></i><i class="shape move" style="left:620px;top:420px" data-dx="0" data-dy="-14" data-rot="-24" data-zoom="0"></i></div></div></section>
+<section class="panel" data-start="3.05" data-a="50" data-b="100" data-from="left"><div class="slide" style="background:radial-gradient(circle at 70% 20%,#2b333c,#0b0e12 70%)"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><div class="ph" style="left:288px;top:132px;scale:1.45;rotate:17deg"><div class="move" data-dx="0" data-dy="-26" data-rot="-1.2" data-zoom="0"><div class="phone"><span class="island"></span><div class="screen s-hotel s-shot"><img src="../mobile-app-landing/assets/img/ecran-application-hotel-marrakech.webp" width="780" height="1636" alt="Exemple d'application mobile pour un hôtel à Marrakech : accueil, services et restaurants"><span class="shot-sys" aria-hidden="true"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div></div></div></div></div></div></section>
+<section class="panel" data-start="4.0" data-a="0" data-b="50" data-from="right"><div class="slide" style="background:#e9eef4"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><div class="ph" style="left:8px;top:42px;scale:0.8;rotate:0deg"><div class="move" data-dx="0" data-dy="-20" data-rot="0" data-zoom="0"><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen bk bk-welcome"><div class="status"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div>
+              <span class="bk-menu"></span>
+              <div class="bk-logo"><svg class="bk-mark" viewBox="0 0 48 48"><use href="#i-mark"/></svg></div>
+              <div class="bk-intro">
+                <b>Vos finances,<br>en un seul geste</b>
+                <p>Un compte clair, sécurisé et pensé pour votre téléphone.</p>
+                <span class="bk-pill">Ouvrir un compte</span>
+                <span class="bk-link">J'ai déjà un compte</span>
+              </div>
+              <i class="bk-home"></i></div></div></div></div><div class="ph" style="left:258px;top:12px;scale:0.88;rotate:0deg"><div class="move" data-dx="0" data-dy="-8" data-rot="0" data-zoom="0"><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen bk bk-dash"><div class="status"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div>
+              <div class="bk-bar"><span class="bk-search"><svg class="ico"><use href="#i-search"/></svg>Rechercher</span><svg class="ico"><use href="#i-bubble"/></svg><svg class="ico"><use href="#i-bell"/></svg></div>
+              <div class="bk-accs"><span class="bk-acc on"><i style="--c:#0b72b5">DH</i><span>MAD<b>24 092,67</b></span></span><span class="bk-acc"><i style="--c:#5b4bb5">€</i><span>EUR<b>780,50</b></span></span><span class="bk-acc"><i style="--c:#d9577c">$</i><span>USD<b>369,70</b></span></span></div>
+              <div class="bk-sky">
+                <b class="bk-total">24 092,67 <em>DH</em></b>
+                <div class="bk-minis"><i></i><i></i><span><svg class="ico"><use href="#i-plus"/></svg></span></div>
+                <div class="bk-actions"><span><i><svg class="ico"><use href="#i-plus"/></svg></i>Ajouter</span><span><i><svg class="ico"><use href="#i-up"/></svg></i>Envoyer</span><span><i><svg class="ico"><use href="#i-swap"/></svg></i>Convertir</span><span><i><svg class="ico"><use href="#i-more"/></svg></i>Plus</span></div>
+              </div>
+              <div class="bk-sheet">
+                <div class="bk-title"><b>Transactions</b><small>Voir tout</small></div>
+                <small class="bk-day">Aujourd'hui</small>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-swap"/></svg></i><span><b>Conversion MAD → EUR</b><small>Change de devises</small></span><span><b>2 000 DH</b><small class="up">≈ 185 €</small></span></div>
+                <div class="bk-move"><i class="bk-av">SB</i><span><b>Salma Bennani</b><small>Virement</small></span><span><b>750 DH</b><small>Carte débit</small></span></div>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-car"/></svg></i><span><b>Course en taxi</b><small>Transport</small></span><span><b>34 DH</b><small>Carte débit</small></span></div>
+                <small class="bk-day">Hier</small>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-bag"/></svg></i><span><b>Épicerie du quartier</b><small>Courses</small></span><span><b>224 DH</b><small>Carte débit</small></span></div>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-pin"/></svg></i><span><b>Repas livré</b><small>Livraison</small></span><span><b>86 DH</b><small>Carte débit</small></span></div>
+              </div>
+              <div class="bk-tabs"><svg class="ico"><use href="#i-home"/></svg><svg class="bk-mark" viewBox="0 0 48 48"><use href="#i-mark"/></svg><svg class="ico"><use href="#i-more"/></svg></div>
+              <i class="bk-home"></i></div></div></div></div><div class="ph" style="left:508px;top:52px;scale:0.8;rotate:0deg"><div class="move" data-dx="0" data-dy="-26" data-rot="0" data-zoom="0"><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen bk bk-card"><div class="status"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div>
+              <div class="bk-top"><svg class="ico"><use href="#i-more"/></svg>
+                <div class="bk-plastic"><span>•••• 8152</span><svg class="bk-mark" viewBox="0 0 48 48"><use href="#i-mark"/></svg><div><svg class="ico"><use href="#i-nfc"/></svg><b>Débit</b></div></div>
+                <i class="bk-next"></i>
+              </div>
+              <div class="bk-pager"><i></i><i></i><i></i></div>
+              <b class="bk-balance">24 092,67 DH</b>
+              <div class="bk-info"><b>Infos de la carte</b><div class="bk-row"><span>Numéro</span><b>•••• •••• •••• 8152</b><svg class="ico"><use href="#i-copy"/></svg></div><div class="bk-row"><span>CVC</span><b>•••</b></div><div class="bk-row"><span>Expire</span><b>08/29</b></div><div class="bk-row"><span>Plafond</span><b>10 000 DH</b></div><div class="bk-switch"><b>Paiement sans contact</b><i></i></div></div>
+              <i class="bk-home"></i></div></div></div></div></div></div></section>
+<section class="panel" data-start="4.15" data-a="50" data-b="75" data-from="up"><div class="slide" style="background:#fff"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><p class="poster move" data-dy="-8">Votre<br>idée,<br>dans leur<br>poche.</p><div class="sticker move" style="left:228px;top:40px;width:112px;height:112px;background:#32a3e4;color:#022134" data-dx="0" data-dy="-5" data-rot="16" data-zoom="0"><b>iOS</b></div><div class="sticker move" style="left:250px;top:366px;width:130px;height:130px;background:#f27a9e;color:#022134" data-dx="0" data-dy="-5" data-rot="-14" data-zoom="0"><b>Android</b></div></div></div></section>
+<section class="panel" data-start="4.3" data-a="75" data-b="100" data-from="down"><div class="slide" style="background:#fe9103"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><div class="sticker move" style="left:40px;top:60px;width:176px;height:176px;background:#fff;color:#022134" data-dx="0" data-dy="-5" data-rot="10" data-zoom="0"><b>Hôtellerie</b></div><div class="sticker move" style="left:190px;top:190px;width:188px;height:188px;background:#022134;color:#fff" data-dx="0" data-dy="-5" data-rot="-12" data-zoom="0"><b>Immobilier</b></div><div class="sticker move" style="left:34px;top:296px;width:168px;height:168px;background:#5bc2d7;color:#022134" data-dx="0" data-dy="-5" data-rot="14" data-zoom="0"><b>Éducation</b></div><div class="sticker move" style="left:196px;top:396px;width:160px;height:160px;background:#f27a9e;color:#022134" data-dx="0" data-dy="-5" data-rot="-9" data-zoom="0"><b>Services</b></div></div></div></section>
+<section class="panel" data-start="5.7" data-a="50" data-b="100" data-from="right"><div class="slide" style="background:#f6f7f9"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><span class="pill" style="left:44px;top:42px">Réalisations</span><div class="feed move" data-dx="-52" data-dy="0" data-rot="0" data-zoom="0"><figure><img src="../mobile-app-landing/assets/img/projet-domy.webp"><figcaption><b>Domy</b>Services à domicile</figcaption></figure><figure><img src="../mobile-app-landing/assets/img/projet-chellal.webp"><figcaption><b>Chellal</b>Santé et pharmacie</figcaption></figure><figure><img src="../mobile-app-landing/assets/img/projet-maison-sucree.webp"><figcaption><b>Maison Sucrée</b>Caisse tactile</figcaption></figure></div></div></div></section>
+<section class="panel" data-start="6.0" data-a="0" data-b="50" data-from="up"><div class="slide" style="background:#d7e6df"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><div class="ph" style="left:258px;top:182px;scale:1.55;rotate:0deg"><div class="move" data-dx="0" data-dy="-30" data-rot="0" data-zoom="0.012"><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-immo"><div class="status"><b>9:41</b><i></i></div>
+            <div class="map">
+              <svg viewBox="0 0 270 230" preserveAspectRatio="xMidYMid slice">
+                <rect width="270" height="230" fill="#e7efe9"/>
+                <path d="M0 40L270 96M0 168l270-44M62 0l40 230M196 0l-30 230" stroke="#fff" stroke-width="12" fill="none"/>
+                <path d="M0 100h270M130 0v230M0 205l150 25M220 0l50 70" stroke="#fff" stroke-width="5" fill="none"/>
+                <path d="M12 118h56v36H12zM178 176h62v40h-62z" fill="#c6e2c9"/>
+              </svg>
+              <span class="pin" style="left:12%;top:24%">1,9 M</span>
+              <span class="pin on" style="left:52%;top:42%">3,45 M</span>
+              <span class="pin" style="left:22%;top:70%">980 K</span>
+              <span class="pin" style="left:68%;top:14%">2,2 M</span>
+            </div>
+            <div class="pad sheet">
+              <div class="app-h"><b>Villa 4 chambres</b><span>Route de l'Ourika, Marrakech</span></div>
+              <div class="trio"><div><b>320</b><small>m²</small></div><div><b>4</b><small>chambres</small></div><div><b>Oui</b><small>piscine</small></div></div>
+              <div class="line"><span>Prix</span><b>3 450 000 DH</b></div>
+              <div class="app-btn">Planifier une visite</div>
+            </div>
+          </div></div></div></div></div></div></section>
+<section class="panel" data-start="7.1" data-a="0" data-b="50" data-from="right"><div class="slide" style="background:#222"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><img class="photo" src="../mobile-app-landing/assets/img/atelier-monarkit.webp" style="object-position:62% 40%" data-dx="0" data-dy="0" data-rot="0" data-zoom="0.05"></div></div></section>
+<section class="panel" data-start="7.95" data-a="50" data-b="100" data-from="up"><div class="slide" style="background:#0b72b5"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><div class="abs move" style="left:0;top:0;width:800px;height:570px;rotate:-16deg" data-dx="-20" data-dy="-12"><div class="ph" style="left:8px;top:-38px;scale:0.78;rotate:0deg"><div class="move" ><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-ecole"><div class="status"><b>9:41</b><i></i></div>
+            <div class="band"><small>Bonjour Yasmine</small><b>Mon école</b>
+              <div class="next"><small>Prochain cours · 10:30</small><b>Mathématiques</b><span>Salle B12</span></div>
+            </div>
+            <div class="pad">
+              <div class="sec">Ma progression</div>
+              <div class="prog"><span>Mathématiques</span><b>82 %</b><i style="--w:82%"></i></div>
+              <div class="prog"><span>Anglais</span><b>68 %</b><i style="--w:68%"></i></div>
+              <div class="prog"><span>Informatique</span><b>91 %</b><i style="--w:91%"></i></div>
+              <div class="sec">Annonces</div>
+              <div class="item"><i></i><span><b>Réunion parents</b><small>Jeudi à 17:00</small></span></div>
+              <div class="item alt"><i></i><span><b>Résultats publiés</b><small>2e trimestre</small></span></div>
+            </div>
+          </div></div></div></div><div class="ph" style="left:248px;top:102px;scale:0.78;rotate:0deg"><div class="move" ><div class="phone"><span class="island"></span><div class="screen s-serv s-pharma"><div class="status" aria-hidden="true"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div><div class="ph-head" aria-hidden="true"><b>Pharmacies à proximité</b><svg class="ico"><use href="#i-search"/></svg></div><img class="ph-map" src="../mobile-app-landing/assets/img/ecran-application-pharmacie-carte.webp" width="375" height="619" alt="Exemple d'application mobile de pharmacie : carte, adresse, distance, favoris, itinéraire et réservation"><div class="ph-tabs" aria-hidden="true"><span><svg class="ico"><use href="#i-home"/></svg>Accueil</span><span class="on"><svg class="ico"><use href="#i-pin"/></svg>Carte</span><span><svg class="ico"><use href="#i-heart"/></svg>Favoris</span><span><svg class="ico"><use href="#i-user"/></svg>Profil</span></div></div></div></div></div><div class="ph" style="left:488px;top:-98px;scale:0.78;rotate:0deg"><div class="move" ><div class="phone"><span class="island"></span><div class="screen s-hotel s-shot"><img src="../mobile-app-landing/assets/img/ecran-application-hotel-marrakech.webp" width="780" height="1636" alt="Exemple d'application mobile pour un hôtel à Marrakech : accueil, services et restaurants"><span class="shot-sys" aria-hidden="true"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div></div></div></div><div class="ph" style="left:728px;top:42px;scale:0.78;rotate:0deg"><div class="move" ><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen bk bk-dash"><div class="status"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div>
+              <div class="bk-bar"><span class="bk-search"><svg class="ico"><use href="#i-search"/></svg>Rechercher</span><svg class="ico"><use href="#i-bubble"/></svg><svg class="ico"><use href="#i-bell"/></svg></div>
+              <div class="bk-accs"><span class="bk-acc on"><i style="--c:#0b72b5">DH</i><span>MAD<b>24 092,67</b></span></span><span class="bk-acc"><i style="--c:#5b4bb5">€</i><span>EUR<b>780,50</b></span></span><span class="bk-acc"><i style="--c:#d9577c">$</i><span>USD<b>369,70</b></span></span></div>
+              <div class="bk-sky">
+                <b class="bk-total">24 092,67 <em>DH</em></b>
+                <div class="bk-minis"><i></i><i></i><span><svg class="ico"><use href="#i-plus"/></svg></span></div>
+                <div class="bk-actions"><span><i><svg class="ico"><use href="#i-plus"/></svg></i>Ajouter</span><span><i><svg class="ico"><use href="#i-up"/></svg></i>Envoyer</span><span><i><svg class="ico"><use href="#i-swap"/></svg></i>Convertir</span><span><i><svg class="ico"><use href="#i-more"/></svg></i>Plus</span></div>
+              </div>
+              <div class="bk-sheet">
+                <div class="bk-title"><b>Transactions</b><small>Voir tout</small></div>
+                <small class="bk-day">Aujourd'hui</small>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-swap"/></svg></i><span><b>Conversion MAD → EUR</b><small>Change de devises</small></span><span><b>2 000 DH</b><small class="up">≈ 185 €</small></span></div>
+                <div class="bk-move"><i class="bk-av">SB</i><span><b>Salma Bennani</b><small>Virement</small></span><span><b>750 DH</b><small>Carte débit</small></span></div>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-car"/></svg></i><span><b>Course en taxi</b><small>Transport</small></span><span><b>34 DH</b><small>Carte débit</small></span></div>
+                <small class="bk-day">Hier</small>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-bag"/></svg></i><span><b>Épicerie du quartier</b><small>Courses</small></span><span><b>224 DH</b><small>Carte débit</small></span></div>
+                <div class="bk-move"><i><svg class="ico"><use href="#i-pin"/></svg></i><span><b>Repas livré</b><small>Livraison</small></span><span><b>86 DH</b><small>Carte débit</small></span></div>
+              </div>
+              <div class="bk-tabs"><svg class="ico"><use href="#i-home"/></svg><svg class="bk-mark" viewBox="0 0 48 48"><use href="#i-mark"/></svg><svg class="ico"><use href="#i-more"/></svg></div>
+              <i class="bk-home"></i></div></div></div></div></div></div></div></section>
+<section class="panel" data-start="8.95" data-a="0" data-b="50" data-from="down"><div class="slide" style="background:#05080f"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><div class="note move" style="left:90px;top:110px;width:340px" data-dx="0" data-dy="-14" data-rot="-1" data-zoom="0"><i style="background:#5bc2d7"></i><span><b>Nouvelle réservation</b><small>Suite Jardin · 3 nuits</small></span></div><div class="note move" style="left:360px;top:235px;width:340px" data-dx="0" data-dy="-24" data-rot="1" data-zoom="0"><i style="background:#f27a9e"></i><span><b>Demande de visite</b><small>Samedi à 11:00</small></span></div><div class="note move" style="left:130px;top:360px;width:340px" data-dx="0" data-dy="-34" data-rot="-1" data-zoom="0"><i style="background:#fe9103"></i><span><b>Rendez-vous confirmé</b><small>Mercredi à 14:00</small></span></div></div></div></section>
+<section class="panel" data-start="9.15" data-a="50" data-b="100" data-from="right"><div class="slide" style="background:#111"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><img class="photo" src="../mobile-app-landing/assets/img/equipe-monarkit.webp" style="object-position:50% 62%" data-dx="0" data-dy="0" data-rot="0" data-zoom="0.06"></div></div></section>
+<section class="panel" data-start="10.25" data-a="0" data-b="50" data-from="left"><div class="slide" style="background:#fff"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><ul class="list move" data-dy="-16"><li>Notifications</li><li>Paiement en ligne</li><li>Géolocalisation</li><li>Chat intégré</li><li>Connexion sécurisée</li></ul><div class="ph" style="left:498px;top:102px;scale:0.95;rotate:6deg"><div class="move" data-dx="0" data-dy="-18" data-rot="0" data-zoom="0"><div class="phone"><span class="island"></span><div class="screen s-serv s-pharma"><div class="status" aria-hidden="true"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div><div class="ph-head" aria-hidden="true"><b>Pharmacies à proximité</b><svg class="ico"><use href="#i-search"/></svg></div><img class="ph-map" src="../mobile-app-landing/assets/img/ecran-application-pharmacie-carte.webp" width="375" height="619" alt="Exemple d'application mobile de pharmacie : carte, adresse, distance, favoris, itinéraire et réservation"><div class="ph-tabs" aria-hidden="true"><span><svg class="ico"><use href="#i-home"/></svg>Accueil</span><span class="on"><svg class="ico"><use href="#i-pin"/></svg>Carte</span><span><svg class="ico"><use href="#i-heart"/></svg>Favoris</span><span><svg class="ico"><use href="#i-user"/></svg>Profil</span></div></div></div></div></div></div></div></section>
+<section class="panel" data-start="11.15" data-a="50" data-b="100" data-from="up"><div class="slide" style="background:#123a8c"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><div class="ph" style="left:123px;top:72px;scale:0.98;rotate:-4deg"><div class="move" data-dx="0" data-dy="-22" data-rot="0" data-zoom="0"><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-ecole"><div class="status"><b>9:41</b><i></i></div>
+            <div class="band"><small>Bonjour Yasmine</small><b>Mon école</b>
+              <div class="next"><small>Prochain cours · 10:30</small><b>Mathématiques</b><span>Salle B12</span></div>
+            </div>
+            <div class="pad">
+              <div class="sec">Ma progression</div>
+              <div class="prog"><span>Mathématiques</span><b>82 %</b><i style="--w:82%"></i></div>
+              <div class="prog"><span>Anglais</span><b>68 %</b><i style="--w:68%"></i></div>
+              <div class="prog"><span>Informatique</span><b>91 %</b><i style="--w:91%"></i></div>
+              <div class="sec">Annonces</div>
+              <div class="item"><i></i><span><b>Réunion parents</b><small>Jeudi à 17:00</small></span></div>
+              <div class="item alt"><i></i><span><b>Résultats publiés</b><small>2e trimestre</small></span></div>
+            </div>
+          </div></div></div></div><div class="ph" style="left:403px;top:132px;scale:0.98;rotate:4deg"><div class="move" data-dx="0" data-dy="-34" data-rot="0" data-zoom="0"><div class="phone"><span class="island"></span><div class="screen s-serv s-pharma"><div class="status" aria-hidden="true"><b>9:41</b><span class="bk-sys"><svg viewBox="0 0 18 12"><path d="M0 8h3v4H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/></svg><svg viewBox="0 0 16 12"><path d="M8 12l-2.600-3.100a4 4 0 015.200 0zM2.800 5.800a8 8 0 0110.400 0l-1.500 1.800a5.600 5.600 0 00-7.400 0zM0 2.500a12.500 12.500 0 0116 0l-1.500 1.800a10 10 0 00-13 0z"/></svg><i></i></span></div><div class="ph-head" aria-hidden="true"><b>Pharmacies à proximité</b><svg class="ico"><use href="#i-search"/></svg></div><img class="ph-map" src="../mobile-app-landing/assets/img/ecran-application-pharmacie-carte.webp" width="375" height="619" alt="Exemple d'application mobile de pharmacie : carte, adresse, distance, favoris, itinéraire et réservation"><div class="ph-tabs" aria-hidden="true"><span><svg class="ico"><use href="#i-home"/></svg>Accueil</span><span class="on"><svg class="ico"><use href="#i-pin"/></svg>Carte</span><span><svg class="ico"><use href="#i-heart"/></svg>Favoris</span><span><svg class="ico"><use href="#i-user"/></svg>Profil</span></div></div></div></div></div></div></div></section>
+<section class="panel" data-start="12.15" data-a="0" data-b="35" data-from="right"><div class="slide" style="background:#222"><div class="box" data-w="560" data-h="570" style="width:560px;height:570px"><img class="photo" src="../mobile-app-landing/assets/img/atelier-monarkit.webp" style="object-position:20% 50%" data-dx="0" data-dy="0" data-rot="0" data-zoom="0.035"></div></div></section>
+<section class="panel" data-start="12.35" data-a="35" data-b="60" data-from="up"><div class="slide" style="background:#0d1116"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><div class="ph" style="left:58px;top:52px;scale:0.88;rotate:0deg"><div class="move" data-dx="0" data-dy="-14" data-rot="0" data-zoom="0"><div class="phone" aria-hidden="true"><span class="island"></span><div class="screen s-immo"><div class="status"><b>9:41</b><i></i></div>
+            <div class="map">
+              <svg viewBox="0 0 270 230" preserveAspectRatio="xMidYMid slice">
+                <rect width="270" height="230" fill="#e7efe9"/>
+                <path d="M0 40L270 96M0 168l270-44M62 0l40 230M196 0l-30 230" stroke="#fff" stroke-width="12" fill="none"/>
+                <path d="M0 100h270M130 0v230M0 205l150 25M220 0l50 70" stroke="#fff" stroke-width="5" fill="none"/>
+                <path d="M12 118h56v36H12zM178 176h62v40h-62z" fill="#c6e2c9"/>
+              </svg>
+              <span class="pin" style="left:12%;top:24%">1,9 M</span>
+              <span class="pin on" style="left:52%;top:42%">3,45 M</span>
+              <span class="pin" style="left:22%;top:70%">980 K</span>
+              <span class="pin" style="left:68%;top:14%">2,2 M</span>
+            </div>
+            <div class="pad sheet">
+              <div class="app-h"><b>Villa 4 chambres</b><span>Route de l'Ourika, Marrakech</span></div>
+              <div class="trio"><div><b>320</b><small>m²</small></div><div><b>4</b><small>chambres</small></div><div><b>Oui</b><small>piscine</small></div></div>
+              <div class="line"><span>Prix</span><b>3 450 000 DH</b></div>
+              <div class="app-btn">Planifier une visite</div>
+            </div>
+          </div></div></div></div></div></div></section>
+<section class="panel" data-start="12.55" data-a="60" data-b="100" data-from="right"><div class="slide" style="background:linear-gradient(150deg,#7a3d8c,#f27a9e)"><div class="box" data-w="640" data-h="570" style="width:640px;height:570px"><img class="abs move" src="../mobile-app-landing/assets/img/app-domy-iphone.webp" style="left:20px;top:40px;width:600px" data-dx="0" data-dy="-14" data-rot="-1.5" data-zoom="0.02"></div></div></section>
+<section class="panel" data-start="14.35" data-a="0" data-b="50" data-from="right"><div class="slide" style="background:linear-gradient(135deg,#022134 35%,#0b72b5)"><div class="box" data-w="800" data-h="570" style="width:800px;height:570px"><img class="abs" src="../mobile-app-landing/assets/img/logo-monarkit-blanc.svg" style="left:48px;top:46px;width:330px"><img class="abs move" src="../mobile-app-landing/assets/img/app-domy-iphone.webp" style="left:150px;top:120px;width:560px" data-dx="-7" data-dy="-16" data-rot="0" data-zoom="0.012"></div></div></section>
+<section class="panel" data-start="14.35" data-a="50" data-b="75" data-from="right"><div class="slide" style="background:#f27a9e"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><div class="note move" style="left:44px;top:120px;width:312px" data-dx="0" data-dy="-9" data-rot="0" data-zoom="0"><i style="background:#32a3e4"></i><span><b>Réservation confirmée</b><small>à l'instant</small></span></div><div class="note move" style="left:70px;top:212px;width:300px" data-dx="0" data-dy="-14" data-rot="0" data-zoom="0"><i style="background:#fe9103"></i><span><b>Paiement reçu</b><small>5 550 DH</small></span></div><p class="say" style="left:44px;bottom:60px;width:320px">Chaque réservation, en direct.</p></div></div></section>
+<section class="panel" data-start="14.35" data-a="75" data-b="100" data-from="right"><div class="slide" style="background:#222"><div class="box" data-w="400" data-h="570" style="width:400px;height:570px"><img class="photo" src="../mobile-app-landing/assets/img/atelier-monarkit.webp" style="object-position:38% 50%" data-dx="0" data-dy="0" data-rot="0" data-zoom="0.035"><div class="icon move" style="left:236px;top:230px" data-dx="0" data-dy="-10" data-rot="7" data-zoom="0"><img src="../mobile-app-landing/assets/img/favicon.png"></div></div></div></section>
+<div id="title"><h1>Parlons de votre<br>prochain projet…</h1><span><svg class="ico"><use href="#i-arrow"/></svg></span></div>
+</div>
+<script src="player.js"></script>
+</body>
+</html>
